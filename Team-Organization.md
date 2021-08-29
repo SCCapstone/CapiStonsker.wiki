@@ -28,4 +28,4 @@
 
 *Informal or Organizational Discussion:* Group Text Message
 
-- \**Contact frequency is expected to be at a maximum of 24 hours under extreme circumstances (i.e. final exams, graduate interviews/exams, illness, or family emergency), however, messages should be responded to preferably well before 12 hours by a fellow team member.\** 
+ \**Contact frequency is expected to be at a maximum of 24 hours under extreme circumstances (i.e. final exams, graduate interviews/exams, illness, or family emergency), however, messages should be responded to preferably well before 12 hours by a fellow team member.\** 
