@@ -6,6 +6,7 @@
 # Logs
 
 - [Matt Duggan](https://github.com/SCCapstone/CapiStonsker/wiki/Matt-Duggan-Personal-Log)
+- [Lauren Hodges](https://github.com/SCCapstone/CapiStonsker/wiki/Lauren-Hodges-Personal-Log)
 
 # Personas
 
