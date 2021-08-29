@@ -2,7 +2,7 @@ Week of:
 
 # September 4, 2021
 
-I created the milestones for this year and I filled out the "Team Organization" wiki. I started my Personal Log. 
+I created the milestones for this year and I filled out the "Team Organization" wiki. I started my "Personal Log". 
 
 # August 28, 2021
 
