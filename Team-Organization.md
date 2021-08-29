@@ -10,7 +10,7 @@
 ### Meeting Location
 - In-Person (Preferred): 
 
-Cool Beans 
+     Cool Beans 
 
      1217 College St
      Columbia, SC 29201
