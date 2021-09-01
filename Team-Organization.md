@@ -6,6 +6,7 @@
 ### Optional Meeting Times (May Change):
 - Weekends
 - Monday 10:00am-11:00am
+- Wednesday 11:00am-12:00am
 
 ### Meeting Location
 - In-Person (Preferred): 
