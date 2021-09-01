@@ -1,4 +1,4 @@
-## CapiStonker Important Team Information
+## CapiStonsker Important Team Information
 
 ### Team Meeting Times
 - Friday 9:00am-11:00am
