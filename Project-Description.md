@@ -1,4 +1,4 @@
-## What is our project?
+## Summary
 This project will be a app/webapp, primarily targeting mobile platforms, that will provide an interactive method to easily access information about the historical markers of South Carolina. 
 
 ## Goals and Feature Descriptions
