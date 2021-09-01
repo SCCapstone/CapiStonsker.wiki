@@ -1,7 +1,7 @@
-##What is our project?
+## What is our project?
 This project will be a app/webapp, primarily targeting mobile platforms, that will provide an interactive method to easily access information about the historical markers of South Carolina. 
 
-##Goals and Feature Descriptions
+## Goals and Feature Descriptions
 The main functionality of this project will be an interactive map of the historical marker locations. The information (name, description, coordinates) for these markers will be stored in a database. This map will access GPS data to track and display the user, allowing additional interaction with nearby markers. 
 
 Other features include:
