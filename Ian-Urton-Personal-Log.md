@@ -1,4 +1,6 @@
 # Week of:
+## September 6, 2021
+I converted the source PDF document for the historical markers information into a .txt file and correctly the formatting errors from doing so. I then wrote a Python program to read in and output a JSON file.
 ## August 30, 2021
 I pitched an idea to the team for our project during our first meeting, and discussed various aspects of implementation such as additional features/functionality, platform, and language. I also started my personal log this week, and updated the Project Description page to reflect our brainstorming.
 ## August 23, 2021
