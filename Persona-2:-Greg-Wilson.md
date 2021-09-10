@@ -15,6 +15,7 @@ Mr. Wilson's favorite class to teach is a local history course called "Bam! Sout
 Mr. Wilson struggles with using technology. He often has to ask his students for help fixing computer issues in class, and he only got a smartphone 5 years ago at his daughter's insistence. Normally, he is resistant to increasing computer and phone usage in the classroom, but he is running out of ideas. Mr. Wilson heard about our app from an old friend and is interested in giving it a try.
 
 ## Summary of Goals and Needs
+### Greg Wilson's goals and needs will determine his user stories (see Mr. Wilson's user story wiki page)
 
 ### Goals
 1. Figure out how to use the app's UI/ get up to speed with app usage quickly
