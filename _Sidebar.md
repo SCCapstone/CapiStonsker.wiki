@@ -20,6 +20,6 @@
 # User Stories
 
 - [Persona 1...@JoeCamm]
-- [User stories for Greg Wilson (3)]
+- [User stories for Greg Wilson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3))
 - [Persona 3...@lehodges511]
 - Persona 4...@MattyD797]
