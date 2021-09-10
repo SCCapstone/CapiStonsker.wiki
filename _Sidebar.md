@@ -12,7 +12,10 @@
 
 # Personas
 
-- 
+- [Persona 1...@JoeCamm]
+- [Persona 2: Greg Wilson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-2:-Greg-Wilson)
+- [Persona 3...@lehodges511]
+- Persona 4...@MattyD797]
 
 # User Stories
 
