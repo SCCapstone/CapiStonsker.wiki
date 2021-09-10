@@ -1,5 +1,9 @@
 ![image](https://user-images.githubusercontent.com/55004488/132918371-ebb89732-2fea-49f5-a482-8f644fcb45ab.png)
 
-Male high school history teacher, age 60 and with some sort of disability (?) or lack of technological fluency, trying to get students to care more about local history
+Greg Wilson is a 60-year-old high school history teacher. He was born and raised in Greenville, SC, where he attended Eastside high school. He graduated from Anderson University in 1983 with his B.A. in History, then went to the University of South Carolina for graduate school, where he finished his M.Ed. in Teaching in 1984. Mr. Wilson has been teaching high school history and geography ever since. Most recently he has been teaching at Dreher high school in Columbia, SC the past 17 years, where he makes $55,720 a year.
 
-TODO add a bunch of stuff
+Mr. Wilson's favorite class to teach is a local history course called "Bam! South Carolina History in a Nutshell." While it is unusual for a high school class to have such an expressive name, Mr. Wilson is passionate about the subject matter, as a lifelong resident of the state. He hopes the title of the course will start getting students excited about South Carolina history. However, Mr. Wilson has increasingly dealt with low student engagement over the past few years, so he is looking for ways to add to the class in an attempt to increase student participation and excitement.
+
+Mr. Wilson struggles with using technology. He often has to ask his students for help fixing computer issues in class, and he only got a smartphone 5 years ago at his daughter's insistence. Normally, he is resistant to increasing computer and phone usage in the classroom, but he is running out of ideas. Mr. Wilson heard about our app from an old friend and is interested in giving it a try.
+
+He hopes our app will provide a way for his students to get excited about discovering historical landmarks in our city and the state, and he is optimistic that using this app will be the solution he needs. However, Mr. Wilson is nervous about learning to use an unfamiliar application. He hopes to be able to set goals for his students on the app and track their progress, but he is not confident in his ability to navigate the app well or troubleshoot when he runs into issues.
