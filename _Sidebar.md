@@ -15,11 +15,11 @@
 - [Persona 1...@JoeCamm]
 - [Persona 2: Greg Wilson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-2:-Greg-Wilson)
 - [Persona 3...@lehodges511]
-- Persona 4...@MattyD797]
+- [Persona 4...@MattyD797]
 
 # User Stories
 
-- [Persona 1...@JoeCamm]
+- [User stories for Persona 1...@JoeCamm]
 - [User stories for Greg Wilson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3))
-- [Persona 3...@lehodges511]
-- Persona 4...@MattyD797]
+- [User stories for Persona 3...@lehodges511]
+- [User stories for Persona 4...@MattyD797]
