@@ -9,6 +9,7 @@
 - [Lauren Hodges](https://github.com/SCCapstone/CapiStonsker/wiki/Lauren-Hodges-Personal-Log)
 - [James Davis](https://github.com/SCCapstone/CapiStonsker/wiki/James-Davis-personal-log)
 - [Ian Urton](https://github.com/SCCapstone/CapiStonsker/wiki/Ian-Urton-Personal-Log)
+- [Joe Cammarata](https://github.com/SCCapstone/CapiStonsker/wiki/Joseph-Cammarata-Personal-Log)
 
 # Personas
 
