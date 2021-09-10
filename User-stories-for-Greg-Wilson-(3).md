@@ -1,0 +1,5 @@
+As a teacher and someone who isn't very comfortable using my smartphone, I don't have the time or patience to sit down for hours to figure out how to use a mobile app. Therefore, I need a **simple and thorough tutorial** to get me up to speed with the app's user interface quickly and with little effort.
+
+As a teacher with a class full of students whose progress I need to track, I need a way to do this easily for 30+ people. To that end, I need the **ability to follow another user** and I need my students to have the **ability to record their progress** on the app so I can see it.
+
+As someone who will be assigning work to students, I need an **easy-to-use search feature** that will use **location tracking** to sort historical markers by proximity to me so I can easily find and assign nearby locations for my students to visit.
