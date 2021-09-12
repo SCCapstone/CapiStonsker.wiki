@@ -22,5 +22,5 @@
 
 - [User stories for Persona 1...@JoeCamm]
 - [User stories for Greg Wilson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3))
-- [User stories for Persona 3...@lehodges511]
+- [User stories for Emily Andrews (2)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Emily-Andrews-(2))
 - [User stories for Persona 4...@MattyD797]
