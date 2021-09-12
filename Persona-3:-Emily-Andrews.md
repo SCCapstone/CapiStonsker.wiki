@@ -1,3 +1,5 @@
+![Emily Andrews](https://github.com/SCCapstone/CapiStonsker/issues/11#issuecomment-917683669)
+
 # Overview
 
 ## Demographics (age, income, education) and job title
@@ -10,7 +12,7 @@ Having grown up and attended college in rural New York, Emily is excited for a l
 Emily was diagnosed with moderate depression her second year of college, so it's very helpful for her to be able to go outside and find things to enjoy, as well as set small goals and receive achievements for reaching them. She heard about the app from her new therapist in the area, and decided to give it a try at her therapist's recommendation.
 
 ## Summary of Goals and Needs
-### Emily Andrews' goals and needs will determine her user stories (see her user story wiki page)
+### Emily Andrews' goals and needs will determine her user stories (see her [user story wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Emily-Andrews-(2)))
 ## Goals
 1. Find nearby locations that she can visit and learn about in her free time/during breaks at work
 2. Track her progress and possibly set goals to encourage her to get out and explore
