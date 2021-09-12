@@ -1,4 +1,4 @@
-![Emily Andrews](https://github.com/SCCapstone/CapiStonsker/issues/11#issuecomment-917683669)
+[[https://user-images.githubusercontent.com/70392402/132998152-b3a7a210-c4d8-4833-839b-2e4fcc25de57.jpg|height=400px]]
 
 # Overview
 
