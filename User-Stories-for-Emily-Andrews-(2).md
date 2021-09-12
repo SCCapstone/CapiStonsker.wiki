@@ -1,0 +1,3 @@
+As someone who struggles with mental health, I need an easy way to motivate myself to get out and do things. Therefore, I need a **way to set location visiting goals**, as well as **keep track of my accomplishments/where I've visited** so that I can feel rewarded for getting out of my comfort zone.
+
+With a demanding work schedule and very little free-time during the week outside of breaks, I need to have **quick access to markers near my location**, as well as **how far they are from my location**, so that I can fit in a nice walk and a little learning before having to go back to my desk for work.
