@@ -18,7 +18,7 @@ Emily was diagnosed with moderate depression her second year of college, so it's
 2. Track her progress and possibly set goals to encourage her to get out and explore
 
 ## Needs
-Easy accessible lists of close-proximity locations, location tracking to sort the list by distance from current location
-A simple way to search for markers in different locations throughout the city
-Achievement tracking and a page for completed achievements
-Ability to add locations that you plan to visit, and check them off as you visit them
+1. Easy accessible lists of close-proximity locations, location tracking to sort the list by distance from current location.
+2. A simple way to search for markers in different locations throughout the city. 
+3. Achievement tracking and a page for completed achievements. 
+4. Ability to add locations that you plan to visit, and check them off as you visit them.
