@@ -11,3 +11,11 @@ I made the requested labels (teacher and readme) and discussed with the team abo
 ## August 21, 2021
 
 Nothing
+
+## September 5, 2021
+
+I created the Team Organization Page. 
+
+## September 12, 2021
+
+I created the Patrick McDougall persona and user stories. 
