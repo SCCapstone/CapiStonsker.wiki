@@ -1,1 +1,5 @@
-ye
+I need to be able to see how far away markers are on the app so I can see what's near me. My free time can be limited and with lots of responsibilities so I also need a way I can either sort by distance or how long it will take me to get to the marker. 
+
+I love walking with my kids but it can be hard to keep up with them and then it will get dark and I just worry about if they will be okay and if it's safe. Even after 5 years in Columbia and we can find ourselves in new neighborhoods and I dont know if I should be okay with Royce just running ahead a few blocks. I wish there was a way to see a metric of what places are okay.
+
+We keep going on these walks to find markers but we kinda lose where we are in neighborhood. And Royce has such a good memory so he'll tell me where he thinks we are and say what we have already seen and then we have to try to go find a new route. I just cant remember what markers we have already gotten so its hard to avoid going down a road we have already been down.
