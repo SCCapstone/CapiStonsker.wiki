@@ -1,0 +1,5 @@
+I recently got out of Covid quarantine about two weeks ago and the fevers have drastically increased my glucose level unpredictability. I can not just go explore like everyone else and need to plan for the worst-case scenario when going to do something new. I would need there to be a way to tell what the difficulty and distance it would be for me to walk, bike, or drive with my mom to some of the local historical markers. 
+
+My only real friend is Alex, but he lives in Texas and is forty years old. He really only plays Fortnite. I would like to make some new friends who would want to learn about the Civil War and how that has impacted the Columbia area. I would need there to be a way for me to explore other profile interests and backgrounds to maybe meet some new people. 
+
+When it is raining, I would really like to further my learning about the Columbia area's history. If it is so fun while going outside, I think it would be important for me to still be active on the application during bad weather when my mom takes my Xbox again. I would need there to either be pictures or another way to still be interactive with the app. 
