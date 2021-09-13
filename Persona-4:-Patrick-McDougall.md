@@ -11,6 +11,7 @@ Patrick recently got punished for not helping his mom with dishes and got his PC
 Patrick struggles with making new friends and going outside without his parents' approval. He has difficulty being alone with no one to help in case of a blood sugar emergency and really needs to plan out his path beforehand. He realizes he needs to stay active in order to keep his sugar's maintained, however, he finds it incredibly boring in Columbia and is much more stimulated by his games at home. Both him and, mainly his mom, are looking for something exciting to do and a way for him to make friends along the way. 
 
 ## Summary of Goals and Needs
+Patrick McDougall's goals and needs will determine his user stories ([see Patrick's user story wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall))
 ### Goals 
 1. Go outside and learn new things about the city in a new and interesting way.
 2. Find the closest historical markers near him. 
