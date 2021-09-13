@@ -16,7 +16,7 @@
 - [Persona 1...@JoeCamm]
 - [Persona 2: Greg Wilson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-2:-Greg-Wilson)
 - [Persona 3: Emily Andrews](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-3:-Emily-Andrews)
-- [Persona 4...@MattyD797]
+- [Persona 4: Patrick McDougall](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-4:-Patrick-McDougall)
 
 # User Stories
 
