@@ -13,14 +13,14 @@
 
 # Personas
 
-- [Persona 1...@JoeCamm]
+- [Persona 1: Jazarah Clarkson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-1:-Jazarah-Clarkson)
 - [Persona 2: Greg Wilson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-2:-Greg-Wilson)
 - [Persona 3: Emily Andrews](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-3:-Emily-Andrews)
 - [Persona 4: Patrick McDougall](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-4:-Patrick-McDougall)
 
 # User Stories
 
-- [User stories for Persona 1...@JoeCamm]
+- [User stories for Jazarah Clarkson]
 - [User stories for Greg Wilson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3))
 - [User stories for Emily Andrews (2)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Emily-Andrews-(2))
 - [User stories for Patrick McDougall (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall)
