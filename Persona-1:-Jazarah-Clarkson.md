@@ -11,7 +11,7 @@ Royce, Jazarahs first born has recently turned 5 and learned that world is an am
 There are about 3 grey historical markers on the path that Jazarah and her kids usually walk. Royce never fails to run up and be the first to touch all the markers and proudly read them while his mom and brother catch up. He masterfully reads the signs, his pronunciations perfect from the countless times he's loudly recited the brief historical descriptions . Jazarah, recognizing his enjoyment, looked for an application where she could find new places to interest Royce.
 
 ## Summary of Goals and Needs
-### Jazarah's Goals and needs influence her user stories([see Mr. Wilson's user story wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3)))
+### Jazarah's Goals and needs influence her user stories([see Jazarah's User Story](https://github.com/SCCapstone/CapiStonsker/wiki/User-Story:-Jazarah-Clarkson)
 
 ### Goals
 1. Be able to see how many historical markers are near her based on how far she wants to walk.
