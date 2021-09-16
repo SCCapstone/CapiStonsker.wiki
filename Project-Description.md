@@ -18,4 +18,6 @@ Backend server: Firebase
 Hosting service: Firebase
 Possible Libraries & APIs: Google Maps, Firebase Auth, Google Sign in, dartleaf
 
+***
+
 Additional features will be investigated as development continues.
