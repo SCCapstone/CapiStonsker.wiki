@@ -10,4 +10,12 @@ Other features include:
 * Individual accomplishments (ex: Visited 50% of Markers in Lexington County)
 * Pathfinding which generates a walking path to visit nearby historical markers
 
+## Technologies
+Framework: Flutter
+Language: Dart
+IDE: IntelliJ or Android Studio
+Backend server: Firebase
+Hosting service: Firebase
+Possible Libraries & APIs: Google Maps, Firebase Auth, Google Sign in, dartleaf
+
 Additional features will be investigated as development continues.
