@@ -20,7 +20,7 @@
 
 # User Stories
 
-- [User stories for Jazarah Clarkson](https://github.com/SCCapstone/CapiStonsker/wiki/User-Story:-Jazarah-Clarkson)
+- [User stories for Jazarah Clarkson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Story:-Jazarah-Clarkson)
 - [User stories for Greg Wilson (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-stories-for-Greg-Wilson-(3))
 - [User stories for Emily Andrews (2)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Emily-Andrews-(2))
 - [User stories for Patrick McDougall (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall)
