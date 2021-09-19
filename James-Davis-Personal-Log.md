@@ -1,4 +1,8 @@
 # Week of:
+## September 13, 2021
+* I added our chosen technologies to the project description
+* On Wednesday, I met with Joe and Lauren. The three of us compiled the list of features we want (from user stories), assigned them a priority, and worked together to start planning out our UI
+* On Friday, I met with the whole team and I assigned everyone a task for the upcoming Design milestone
 ## September 6, 2021
 * I created a persona and 3 corresponding user stories for this week's milestone
 * I met with Joe and Lauren to discuss this week's milestone as well as which hybrid app framework we should use to design our app. We decided on Google's flutter (with pros/ cons/ discussion archived under Issue #1 "Choosing a hybrid app framework")
