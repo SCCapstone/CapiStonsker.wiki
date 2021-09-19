@@ -1,7 +1,7 @@
 # What will be on the page
 ## Map
 * This will take up the full screen except for the parts covered by the search bar and buttons
-* Centered on current location on startup?
+* Centered on current location on startup
 * Historical markers within map window will be shown
 ## Search bar
 * Top middle (think Google maps UI)
