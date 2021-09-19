@@ -11,8 +11,9 @@
 # What other pages need to be accessible from this page
 * [Home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 * [My markers](https://github.com/SCCapstone/CapiStonsker/wiki/My-markers-UI-design-notes)
-* Plan Route
-* Wishlist
+* [Plan Route](https://github.com/SCCapstone/CapiStonsker/wiki/Plan-route-UI-design-notes)
+* [Wishlist](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
+* [Friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
 * [Account](https://github.com/SCCapstone/CapiStonsker/wiki/Account-page-UI-design-notes)
 * Settings (if we end up doing a settings page)
 # How will a user navigate to each page
