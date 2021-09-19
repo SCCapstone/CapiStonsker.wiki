@@ -25,7 +25,7 @@
 - [User stories for Emily Andrews (2)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Emily-Andrews-(2))
 - [User stories for Patrick McDougall (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall)
 
-# UI Page Design Notes
+# UI Page Design + Navigation Notes
 - [HOME](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 - [ACCOUNT @MattyD797]
 - [MY MARKERS @Urton-Ian28]
