@@ -28,7 +28,7 @@
 # UI Page Design + Navigation Notes
 - [HOME](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 - [ACCOUNT @MattyD797](https://github.com/SCCapstone/CapiStonsker/wiki/Account-page-UI-design-notes)
-- [MY MARKERS @Urton-Ian28]
+- [MY MARKERS @Urton-Ian28](https://github.com/SCCapstone/CapiStonsker/wiki/My-markers-UI-design-notes)
 - [PLAN ROUTE @MattyD797]
 - [WISHLIST @lehodges511]
 - [FRIENDS @lehodges511]
