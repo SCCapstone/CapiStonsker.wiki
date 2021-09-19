@@ -34,5 +34,5 @@
 - [FRIENDS @lehodges511](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
 - [MENU (2/3rds page)](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
 - [MARKER PREVIEW (when I click on a marker) @Urton-Ian28](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-preview-UI-design-notes)
-- [MARKER DETAIL (when I click on marker preview) @Urton-Ian28](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-detail-UI-design-notes)
-- [MARKER LIST](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-list-UI-design-notes)
+- [MARKER DETAIL (when I click on marker preview for more info) @Urton-Ian28](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-detail-UI-design-notes)
+- [MARKER LIST (list of nearby markers sorted by proximity)](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-list-UI-design-notes)
