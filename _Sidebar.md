@@ -35,3 +35,4 @@
 - [MENU (2/3rds page)](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
 - [MARKER PREVIEW (when I click on a marker) @Urton-Ian28]
 - [MARKER DETAIL (when I click on marker preview) @Urton-Ian28]
+- [MARKER LIST}(https://github.com/SCCapstone/CapiStonsker/wiki/Marker-list-UI-design-notes)
