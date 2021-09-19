@@ -26,12 +26,12 @@
 - [User stories for Patrick McDougall (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall)
 
 # UI Page Design Notes
-- [HOME @jamesdavis12](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
+- [HOME](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 - [ACCOUNT @MattyD797]
 - [MY MARKERS @Urton-Ian28]
 - [PLAN ROUTE @MattyD797]
 - [WISHLIST @lehodges511]
 - [FRIENDS @lehodges511]
-- [MENU (2/3rds page) @jamesdavis12](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
+- [MENU (2/3rds page)](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
 - [MARKER PREVIEW (when I click on a marker) @Urton-Ian28]
 - [MARKER DETAIL (when I click on marker preview) @Urton-Ian28]
