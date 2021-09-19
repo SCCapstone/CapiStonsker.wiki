@@ -7,7 +7,7 @@
 * Top middle (think Google maps UI)
 ## Button 1
 * Bottom left
-* This button will open up the [menu](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes) page, which will take up 2/3 of the page. (Full-height, flush to screen edge on left)
+* This button will open up the [Menu](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes) page, which will take up 2/3 of the page. (Full-height, flush to screen edge on left)
 ## Button 2
 * Bottom right
 * This button will open up the [Marker List](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-list-UI-design-notes) page
