@@ -46,5 +46,5 @@
 
 # How will a user navigate to each page
 
-- The profile image on the home screen will take the user to the user profile information. 
+- The profile image on the [home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes) screen will take the user to the user profile information. 
 - Other accounts can access the page from their search [friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) list. 
