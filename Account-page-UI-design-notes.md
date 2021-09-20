@@ -47,4 +47,4 @@
 # How will a user navigate to each page
 
 - The profile image on the home screen will take the user to the user profile information. 
-- Other accounts can access the page from their search friends list. 
+- Other accounts can access the page from their search [friends]() list. 
