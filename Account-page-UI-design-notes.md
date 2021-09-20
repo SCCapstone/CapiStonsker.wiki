@@ -41,9 +41,9 @@
 
 # What other pages need to be accessible from this page
 
-- The back arrow in the top left will take you to the home screen. 
-- The settings button will be next to the edit profile page. 
-- Each list will either take you to the friends or markers page. 
+- The back arrow in the top left will take you to the [home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes) screen. 
+- The settings button will be next to the edit profile page and will take you to an editable version of the page. 
+- Each list will either take you to the [friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) or [markers] page. 
 
 # How will a user navigate to each page
 
