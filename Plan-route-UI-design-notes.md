@@ -24,8 +24,10 @@
 
 # What other pages need to be accessible from this page
 
-- Any marker lists need access to the page. 
-- Wishlist
-- 
+- Any marker lists need access to the page from the [marker preview](). 
+- The home page so users can quickly access interesting locations. 
 
 # How will a user navigate to each page
+
+- User can navigate back to the previous screen by an arrow in the top left. 
+- User can access any [marker preview]() by pressing a marker in the map. 
