@@ -49,3 +49,5 @@
 
 - The profile image on the [home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes) screen will take the user to the user profile information. 
 - Other accounts can access the page from their search [friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) list. 
+- Lists can be pressable links to their respective pages. 
+- Buttons will be present to edit, delete, or share either the profile or for going to pages to manage lists. 
