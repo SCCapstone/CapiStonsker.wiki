@@ -12,7 +12,7 @@
 - Short description of historical interests
 - Can include a set of predefined categories, e.g. civil war, government, slavery, and trade. 
 
-## Favorite Site list
+## Shortened Wishlist
 
 - A list of sites visited that you enjoyed and can mark for later. 
 - Includes an icon or a user set image with a short subtitle of the marker. 
@@ -43,7 +43,7 @@
 
 - The back arrow in the top left will take you to the [home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes) screen. 
 - The settings button will be next to the edit profile page and will take you to an editable version of the page. 
-- Each list will either take you to the [friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) or [markers](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) page. 
+- Each list will either take you to the [friends](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes), [wishlist](), or [markers](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes) page. 
 
 # How will a user navigate to each page
 
