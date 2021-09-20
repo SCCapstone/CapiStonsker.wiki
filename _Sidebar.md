@@ -29,7 +29,7 @@
 - [HOME](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 - [ACCOUNT](https://github.com/SCCapstone/CapiStonsker/wiki/Account-page-UI-design-notes)
 - [MY MARKERS @Urton-Ian28](https://github.com/SCCapstone/CapiStonsker/wiki/My-markers-UI-design-notes)
-- [PLAN ROUTE @MattyD797](https://github.com/SCCapstone/CapiStonsker/wiki/Plan-route-UI-design-notes)
+- [PLAN ROUTE](https://github.com/SCCapstone/CapiStonsker/wiki/Plan-route-UI-design-notes)
 - [WISHLIST @lehodges511](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
 - [FRIENDS @lehodges511](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
 - [MENU (2/3rds page)](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
