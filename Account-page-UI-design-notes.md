@@ -43,6 +43,7 @@
 
 - The back arrow in the top left will take you to the home screen. 
 - The settings button will be next to the edit profile page. 
+- Each list will either take you to the friends or markers page. 
 
 # How will a user navigate to each page
 
