@@ -25,7 +25,7 @@
 # What other pages need to be accessible from this page
 
 - Any marker lists need access to the page from the [marker preview](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-preview-UI-design-notes). 
-- The [home]() page so users can quickly access interesting locations. 
+- The [home](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes) page so users can quickly access interesting locations. 
 
 # How will a user navigate to each page
 
