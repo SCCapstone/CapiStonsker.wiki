@@ -29,7 +29,7 @@
 
 ## Share with Friends
 
-- List of friends will be listed with the corresponding profile image. 
+- Shortened list of friends will be listed with the corresponding profile image. 
 - Next to the friend will be three dots that will bring up a popup corresponding to whether the user wants to share a site, send a message, remove, or block a friend.  
 - At the top of the list will be a search bar that can search by sites visited, interests, or name. 
 - In the bottom will be a search new friends button which will take them to a new screen. 
