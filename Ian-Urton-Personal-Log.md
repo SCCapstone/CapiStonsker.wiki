@@ -1,4 +1,6 @@
 # Week of:
+## September 13, 2021
+I met with the team on Friday where we brainstormed UI design elements. I also began looking into and learning about using Flutter.
 ## September 6, 2021
 I converted the source PDF document for the historical markers information into a .txt file and correctly the formatting errors from doing so. I then wrote a Python program to read in and output a JSON file. The total estimate of time spent on this portion with writing the code and correcting formatting errors in the .txt document is 10-12 hours.
 ## August 30, 2021
