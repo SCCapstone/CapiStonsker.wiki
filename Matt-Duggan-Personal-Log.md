@@ -1,5 +1,17 @@
 # Week of:
 
+## September 19, 2021
+
+Finalized team technology requirements for project organization wiki. I researched UI designs and functionality in application development. This included web searching, but also on the app store of some competing apps in Texas and Louisiana. I looked at how they designed their apps and looked at reviews for possible improvements customers were looking for in these applications. Additionally, I researched Flutter and what type of libraries we can integrate into the application.
+
+## September 12, 2021
+
+I created the Patrick McDougall persona and user stories. 
+
+## September 5, 2021
+
+I created the Team Organization Page. 
+
 ## September 4, 2021
 
 I created the milestones for this year and I filled out the "Team Organization" wiki. I started my "Personal Log". 
@@ -12,10 +24,5 @@ I made the requested labels (teacher and readme) and discussed with the team abo
 
 Nothing
 
-## September 5, 2021
 
-I created the Team Organization Page. 
 
-## September 12, 2021
-
-I created the Patrick McDougall persona and user stories. 
