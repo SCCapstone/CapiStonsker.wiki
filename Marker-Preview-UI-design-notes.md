@@ -4,8 +4,8 @@
 * From this page, a small icon will allow this marker to be added to the My Markers list.
 
 # What other pages need to be accessible from this page
-* The user will need to return to the home page.
-* Each marker's detailed information page can be opened from the preview.
+* The user will need to return to the [home page](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes).
+* Each marker's [detailed information](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-detail-UI-design-notes) page can be opened from the preview.
 
 # How will a user navigate to each page
 * User can swipe out of the small window take them back to the home page.
