@@ -1,4 +1,6 @@
 # Week of:
+## September 20, 2021
+I added the UI design notes for the My Markers, Marker Preview, and Marker Detail pages.
 ## September 13, 2021
 I met with the team on Friday where we brainstormed UI design elements. I also began looking into and learning about using Flutter.
 ## September 6, 2021
