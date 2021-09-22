@@ -1,5 +1,5 @@
 # What will be on the page
-##List of Markers Visited
+## List of Markers Visited
 * The primary function of this page will be to display the list of markers visited.
 * This list will need to display the shortened version of each marker's info, like that in the marker map previews. This includes the name, county, and relative location. 
 * An option to remove the marker from the page will be needed.
