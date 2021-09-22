@@ -5,8 +5,8 @@
 * An option to remove the marker from the page will be needed.
 
 # What other pages need to be accessible from this page
-* The user will need to return to the home page.
-* Each entry can open a Marker Detail page for that marker.
+* The user will need to return to the [home page](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes).
+* Each entry can open a [Marker Detail](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-detail-UI-design-notes) page for that marker.
 
 # How will a user navigate to each page
 * User can select a marker in the list to open the Marker Detail page.
