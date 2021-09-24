@@ -31,7 +31,7 @@
 - [MY MARKERS](https://github.com/SCCapstone/CapiStonsker/wiki/My-markers-UI-design-notes)
 - [PLAN ROUTE](https://github.com/SCCapstone/CapiStonsker/wiki/Plan-route-UI-design-notes)
 - [WISHLIST](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
-- [FRIENDS](https://github.com/SCCapstone/CapiStonsker/wiki/Wishlist-page-UI-design-notes)
+- [FRIENDS](https://github.com/SCCapstone/CapiStonsker/wiki/Friends-page-UI-design-notes)
 - [MENU (2/3rds page)](https://github.com/SCCapstone/CapiStonsker/wiki/Menu-UI-design-notes)
 - [MARKER PREVIEW (when I click on a marker)](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-preview-UI-design-notes)
 - [MARKER DETAIL (when I click on marker preview for more info)](https://github.com/SCCapstone/CapiStonsker/wiki/Marker-detail-UI-design-notes)
