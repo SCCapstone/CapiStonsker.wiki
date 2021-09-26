@@ -1,4 +1,6 @@
 # Week of:
+## September 20, 2021
+* Started working on demo flutter app for Research milestone
 ## September 13, 2021
 * I added our chosen technologies to the project description
 * On Wednesday, I met with Joe and Lauren. The three of us compiled the list of features we want (from user stories), assigned them a priority, and worked together to start planning out our UI
