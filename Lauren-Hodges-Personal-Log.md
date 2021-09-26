@@ -1,5 +1,12 @@
 # Week of:
 ***
+## September 19, 2021
+- I created wiki pages for notes on the UI of WISHLIST and FRIENDS pages. These are notes for Joe, who will be sketching the pages this week. 
+***
+## September 12, 2021
+- I met with Joe and James to compile a list of features we want in the app and prioritized them based on importance for app use. We also worked together to start planning our UI.
+- I met with the whole group on Friday and we discussed the Design milestone. James assigned tasks to each member.
+***
 ## September 5, 2021
 - I created a persona with two user stories for this week's milestone.
 - I met with Joe and James to discuss which hybrid app framework to use to build our app, and we decided on Flutter (with pros/cons listed under "Choosing a hybrid framework" issue)
