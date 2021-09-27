@@ -26,6 +26,7 @@
 - [User stories for Patrick McDougall (3)](https://github.com/SCCapstone/CapiStonsker/wiki/User-Stories-for-Patrick-McDougall)
 
 # UI Page Design + Navigation Notes
+- [DESIGN](https://github.com/SCCapstone/CapiStonsker/wiki/Design)
 - [HOME](https://github.com/SCCapstone/CapiStonsker/wiki/Home-page-UI-design-notes)
 - [ACCOUNT](https://github.com/SCCapstone/CapiStonsker/wiki/Account-page-UI-design-notes)
 - [MY MARKERS](https://github.com/SCCapstone/CapiStonsker/wiki/My-markers-UI-design-notes)
