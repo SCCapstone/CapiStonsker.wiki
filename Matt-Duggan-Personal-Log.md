@@ -1,5 +1,8 @@
 # Week of:
 
+## September 25, 2021
+Created the design template for the account page and plan route page. I included the requirements needed for each page along with links to every page. 
+
 ## September 19, 2021
 
 Finalized team technology requirements for project organization wiki. I researched UI designs and functionality in application development. This included web searching, but also on the app store of some competing apps in Texas and Louisiana. I looked at how they designed their apps and looked at reviews for possible improvements customers were looking for in these applications. Additionally, I researched Flutter and what type of libraries we can integrate into the application.
