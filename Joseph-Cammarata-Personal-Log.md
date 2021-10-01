@@ -1,4 +1,5 @@
 ## September 20-27, 2021
+* 09/24: Drew out and put together all of the individual PAGES into one cohesive UI flow. Instead of sketching it out in a basic or rudimentary way I drew out the UI on paper and kept everything very professional and informative. This took about 10 hours to put all down but by the end, showed in detail the flow of our app.
 
 ## September 13-20, 2021
 * 09/17: The entire group met to take the features referenced on the 09/14 meeting and map out what pages of our UI they would be displayed on. We allocated responsibility for designing the individual pages amongst everyone except me. My job is to compile all of these into one cohesive flow of what the UI will be. I downloaded some apps that are similar to what we want accomplish to pick out and get inspiration for UI frameworks I like.
