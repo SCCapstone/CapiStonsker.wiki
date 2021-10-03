@@ -1,4 +1,6 @@
 # Week of:
+## September 27, 2021
+* Nothing
 ## September 20, 2021
 * Started working on demo flutter app for Research milestone
 ## September 13, 2021
