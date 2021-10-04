@@ -1,3 +1,6 @@
+## September 27-OCT 04, 2021
+* Generally worked on creating the flutter app and evaluated the notes for the UI as a group 
+
 ## September 20-27, 2021
 * 09/24: Drew out and put together all of the individual PAGES into one cohesive UI flow. Instead of sketching it out in a basic or rudimentary way I drew out the UI on paper and kept everything very professional and informative. This took about 10 hours to put all down but by the end, showed in detail the flow of our app.
 
