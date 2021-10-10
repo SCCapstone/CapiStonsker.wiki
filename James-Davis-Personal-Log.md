@@ -1,4 +1,9 @@
 # Week of:
+## October 4, 2021
+* I created hello world flutter apps from tutorials to learn flutter and dart
+* I used what I learned from creating tutorials to create a Local Historical Markers app with map and list pages, integrating the Google Maps API with some of the data we will be using for the final project
+* [Link to my personal repo for Research milestone](https://github.com/SCCapstone/research-milestone-jamesdavis12)
+* 
 ## September 27, 2021
 * Nothing
 ## September 20, 2021
