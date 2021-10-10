@@ -20,6 +20,9 @@
             		Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
        		Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
+- The Home page 
+[https://github.com/SCCapstone/CapiStonsker/blob/main/Design/HomeScreen%20(1).pdf]
+
 # Feature 2: Firebase Data Storage Backend
 
 	Feature 2.1: The system shall authenticate user with login information.
