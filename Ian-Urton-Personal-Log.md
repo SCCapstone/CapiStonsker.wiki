@@ -1,5 +1,8 @@
 # Week of:
-##September 27, 2021
+## October 4, 2021
+I completed my personal research project implementing JSON import and Firebase writing/reading.
+Research Repo: https://github.com/SCCapstone/research-milestone-Urton-Ian28
+## September 27, 2021
 I met with Joe to discuss the overall design notes he created and researched wireframing sites for the Requirements milestone document. I also researched further into Flutter for the Research milestone.
 ## September 20, 2021
 I added the UI design notes for the My Markers, Marker Preview, and Marker Detail pages.
