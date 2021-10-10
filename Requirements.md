@@ -1,9 +1,9 @@
 ## Feature 1: Map
 &nbsp; 
 
-### Feature 1.1: The system shall be able to add markers.
+### &nbsp; Feature 1.1: The system shall be able to add markers.
 
-&nbsp; 
+
 ### Feature 1.2: The system shall be able to utilize location tracking.
 &nbsp; ### Feature 1.3: The user shall be able to navigate to markers.
 &nbsp; ### Feature 1.4: The user shall be able to find markers in a specified polygon.
