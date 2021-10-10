@@ -21,7 +21,7 @@
 # Feature 2: Add navigation
 Feature 2.1: Create a menu bar
 > 2.1.1: User can click on Account Profile Picture to go to Account page
-> 2.1.2 
+> 2.1.2: User can click on HOME to go to home page
 Feature 2.2: Create the different pages
 Feature 2.3: Add routing to pages through the menu bar
 Feature 2.4: Add routing to pages through normal usage of the app (e.g. 
