@@ -1,4 +1,4 @@
-## Feature 1: Map
+# Feature 1: Map
 
 	Feature 1.1: The system shall import map layer from google maps.
 	Feature 1.2: The system shall be able to add markers.
@@ -17,7 +17,7 @@
             	Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
        	Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
-## Feature 2: Firebase Data Storage Backend
+# Feature 2: Firebase Data Storage Backend
 
 	Feature 2.1: The system shall authenticate user with login information.
    		Feature 2.1.1: The user shall be able to authenticate with a username.
