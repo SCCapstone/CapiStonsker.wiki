@@ -1,21 +1,20 @@
 ## Feature 1: Map
-&nbsp; 
 
-&nbsp; Feature 1.1: The system shall be able to add markers.\n
-&nbsp; Feature 1.2: The system shall be able to utilize location tracking.
-&nbsp; Feature 1.3: The user shall be able to navigate to markers.
-&nbsp; Feature 1.4: The user shall be able to find markers in a specified polygon.
-&nbsp; Feature 1.5: The user shall be able to find markers in a specified radius.
-&nbsp; Feature 1.6: The user shall be able to find markers in an enclosed area specified by the user.
-&nbsp; Feature 1.8: The system shall fly to user's current location.
-&nbsp;&nbsp; Feature 1.8.1: The system shall be able to display markers in flown location.
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1: The user shall be able to touch a marker to get a popup of the marker. 
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1.1: The system shall display the title of the marker in the popup.
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1.2: The system shall display the county of the marker in the popup.
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1.3: The system shall display the distance of the marker in the popup.
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1.4: The system shall display the favorites icon (heart) of the marker in the popup.
-&nbsp;&nbsp;&nbsp; Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
-&nbsp;&nbsp; Feature 1.8.2: The system shall be able to display user's current location with a person icon.
+1. Feature 1.1: The system shall be able to add markers.
+2. Feature 1.2: The system shall be able to utilize location tracking.
+3. Feature 1.3: The user shall be able to navigate to markers.
+4. Feature 1.4: The user shall be able to find markers in a specified polygon.
+5. Feature 1.5: The user shall be able to find markers in a specified radius.
+6. Feature 1.6: The user shall be able to find markers in an enclosed area specified by the user.
+7. Feature 1.8: The system shall fly to user's current location.
+    1. Feature 1.8.1: The system shall be able to display markers in flown location.
+        1. Feature 1.8.1.1: The user shall be able to touch a marker to get a popup of the marker. 
+            1. Feature 1.8.1.1.1: The system shall display the title of the marker in the popup.
+            2. Feature 1.8.1.1.2: The system shall display the county of the marker in the popup.
+            3. Feature 1.8.1.1.3: The system shall display the distance of the marker in the popup.
+            4. Feature 1.8.1.1.4: The system shall display the favorites icon (heart) of the marker in the popup.
+            5. Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
+        2. Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
 
 
