@@ -21,8 +21,8 @@
 
 	Feature 2.1: The system shall authenticate user with login information.
    		Feature 2.1.1: The user shall be able to authenticate with a username.
-       Feature 2.1.2: The user shall be able to authenticate with a password.
-    Feature 2.2: The System shall fetch user data from Firebase.
+                Feature 2.1.2: The user shall be able to authenticate with a password.
+        Feature 2.2: The System shall fetch user data from Firebase.
 		Feature 2.2.1: The system shall fetch user name. 
 		Feature 2.2.2: The system shall fetch user id. 
 		Feature 2.2.3: The system shall fetch user biography. 
@@ -36,13 +36,19 @@
 		Feature 2.3.4: The system shall create a dummy marker wishlist. 
 		Feature 2.3.5: The system shall create a dummy markers visited list. 
 		Feature 2.3.6: The system shall create a dummy friends list. 
-    Feature 2.4: The system shall track existing user data. 
+        Feature 2.4: The system shall track existing user data. 
 		Feature 2.4.1: The system shall store unique user id. 
 		Feature 2.4.2: The system shall store user specified username. 
 		Feature 2.4.3: The system shall store user specified biography. 
 		Feature 2.4.4: The system shall store marker wishlist. 
 		Feature 2.4.5: The system shall store markers visited list. 
 		Feature 2.4.6: The system shall store friends list. 
+        Feature 2.5: The system will store marker data.
+		Feature 2.4.1: The system shall store the marker name.
+		Feature 2.4.2: The system shall store the marker relative location.
+		Feature 2.4.3: The system shall store the marker description.
+		Feature 2.4.4: The system shall store the marker GPS coordinates.
+		Feature 2.4.5: The system shall store the marker county.
 
 # Feature 3: Pages 
 
@@ -72,14 +78,13 @@
     		Feature 3.1.9: User can click outside of the menu to exit the menu bar.
 	Feature 3.2: The system shall display the user mini menu. 
 		Feature 3.2.1: The system shall display the username of the user. 
-		Feature 3.2.2: The system shall display the markers visited by the user from the total. 			Feature 3.2.3: The system shall display user profile image of the user. 
+		Feature 3.2.2: The system shall display the markers visited by the user from the total. 			
+                Feature 3.2.3: The system shall display user profile image of the user. 
 		Feature 3.2.3.1: The user shall be able to click on the profile image to go to the Account page. 
 	Feature 3.3.: The user goes to the map by clicking the right side of the screen. 
 
-
-
-
 # Feature 4: User profile
+
 	Feature 4.1: The system shall display the user profile image. 
 		Feature 4.1.1: The user shall change their profile image by clicking the profile image to display a popup.
 			Feature 4.1.1.1: The user shall be able to pick to take a new image. 
@@ -93,7 +98,3 @@
 		Feature 4.5.1 The system shall notify a user when they have a friend request
 		Feature 4.5.2 The system shall notify a user when they reach a new marker.
 	Feature 4.6: The user shall search for friends in the search bar. 
-
-
-
-
