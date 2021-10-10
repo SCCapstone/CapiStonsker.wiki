@@ -2,6 +2,7 @@
 
 - [Team Organization](https://github.com/SCCapstone/CapiStonsker/wiki/Team-Organization)
 - [Project Description](https://github.com/SCCapstone/CapiStonsker/wiki/Project-Description)
+- [Requirements](https://github.com/SCCapstone/CapiStonsker/wiki/Requirements)
 
 # Logs
 
