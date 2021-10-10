@@ -83,7 +83,7 @@
 		Feature 3.2.3.1: The user shall be able to click on the profile image to go to the Account page. 
 	Feature 3.3.: The user goes to the map by clicking the right side of the screen. 
 
-# Feature 4: User profile
+# Feature 4: User Profile
 
 	Feature 4.1: The system shall display the user profile image. 
 		Feature 4.1.1: The user shall change their profile image by clicking the profile image to display a popup.
