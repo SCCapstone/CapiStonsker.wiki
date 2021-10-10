@@ -1,1 +1,56 @@
-# Requirements
+# Feature 1: Map
+## Feature 1.1: Add markers
+## Feature 1.2: Current location tracking
+## Feature 1.3: Navigation to markers
+
+# Feature 2: Add navigation
+## Feature 2.1: Create a menu bar
+## Feature 2.2: Create the different pages
+## Feature 2.3: Add routing to pages through the menu bar
+## Feature 2.4: Add routing to pages through normal usage of the app (e.g. 
+
+# Feature 3: Connect to Firebase for backend
+## Feature 3.1: User authentication
+## Feature 3.2: Save marker data to backend
+### Feature 3.2.1: Figure out fetching data from Firebase; when can we grab some but not all data
+### Feature 3.2.2: Determine if it would be useful to store some data locally
+## Feature 3.3: Tracking individual user data
+### Feature 3.3.1: Confirming that a user has visited a location
+### Feature 3.3.2: Allowing a user to create a wishlist
+### Feature 3.3.3: Add accomplishments/ milestones
+
+# Feature 4: User profile
+## 
+
+Feature : Camera
+Feature : User can upload profile picture
+Feature : User can take a picture of a marker
+
+Feature : Getting needed data from backend
+Feature : Sorting markers by distance from user
+- on search bar
+- on marker list
+Feature : Implement search bar and search through saved marker data
+- search bar for wishlisted locations
+- search bar for visited locations
+- search by different params (name, etc)
+
+Feature : user notifications
+- push notifications
+- email notifications
+- notify a user of friend requests
+- notify a user when they are confirmed to have visited a marker
+- notify a user when they reach an achievement
+
+Feature : Add a user tutorial that is available the first time a user opens the app
+- make this accessible in the menu if needed again
+
+Feature : Design the ability for the app to do route planning based on user parameters
+
+Feature : Create a way for users to give feedback on markers
+- rate safety of marker
+- rate accessibility of marker
+- add other comments
+
+Feature : Ability to interact with other users
+- follow other users/ add friends
