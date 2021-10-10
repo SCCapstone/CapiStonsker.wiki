@@ -98,3 +98,14 @@
 		Feature 4.5.1 The system shall notify a user when they have a friend request
 		Feature 4.5.2 The system shall notify a user when they reach a new marker.
 	Feature 4.6: The user shall search for friends in the search bar. 
+
+# Feature 5: Tutorial
+
+	Feature 5.1: The user shall be able to access a tutorial upon downloading the app.
+	Feature 5.2: The user shall be able to access a tutorial on the MENU page.
+	Feature 5.3: The user shall be able to begin the animation of the tutorial.
+		Feature 5.3.1: The system shall give a description of each button.
+		Feature 5.3.2: The system shall give a description of each page. 
+		Feature 5.3.3: The system will ask the user to interact with the buttons. 
+		Feature 5.3.4: The user can skip the interaction with a skip button. 
+		Feature 5.3.5: The user shall be able to skip the whole tutorial at any point in the tutorial. 
