@@ -14,15 +14,15 @@
            		Feature 1.8.1.1.2: The system shall display the county of the marker in the popup.
            		Feature 1.8.1.1.3: The system shall display the distance of the marker in the popup.
           		Feature 1.8.1.1.4: The system shall display the favorites icon (heart) of the marker in the popup.
-            	Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
-       	Feature 1.8.2: The system shall be able to display user's current location with a person icon.
+            		Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
+       		Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
 # Feature 2: Firebase Data Storage Backend
 
 	Feature 2.1: The system shall authenticate user with login information.
-   		Feature 2.1.1: The user shall be able to authenticate with a username.
-                Feature 2.1.2: The user shall be able to authenticate with a password.
-        Feature 2.2: The System shall fetch user data from Firebase.
+		Feature 2.1.1: The user shall be able to authenticate with a username.
+		Feature 2.1.2: The user shall be able to authenticate with a password.
+	Feature 2.2: The System shall fetch user data from Firebase.
 		Feature 2.2.1: The system shall fetch user name. 
 		Feature 2.2.2: The system shall fetch user id. 
 		Feature 2.2.3: The system shall fetch user biography. 
@@ -36,52 +36,52 @@
 		Feature 2.3.4: The system shall create a dummy marker wishlist. 
 		Feature 2.3.5: The system shall create a dummy markers visited list. 
 		Feature 2.3.6: The system shall create a dummy friends list. 
-        Feature 2.4: The system shall track existing user data. 
+	Feature 2.4: The system shall track existing user data. 
 		Feature 2.4.1: The system shall store unique user id. 
 		Feature 2.4.2: The system shall store user specified username. 
 		Feature 2.4.3: The system shall store user specified biography. 
 		Feature 2.4.4: The system shall store marker wishlist. 
 		Feature 2.4.5: The system shall store markers visited list. 
-		Feature 2.4.6: The system shall store friends list. 
-        Feature 2.5: The system will store marker data.
-		Feature 2.4.1: The system shall store the marker name.
-		Feature 2.4.2: The system shall store the marker relative location.
-		Feature 2.4.3: The system shall store the marker description.
-		Feature 2.4.4: The system shall store the marker GPS coordinates.
+		Feature 2.4.6: The system shall store friends list.
+	Feature 2.5: The system will store marker data.
+		Feature 2.5.1: The system shall store the marker name.
+		Feature 2.5.2: The system shall store the marker relative location.
+		Feature 2.5.3: The system shall store the marker description.
+		Feature 2.5.4: The system shall store the marker GPS coordinates.
 		Feature 2.4.5: The system shall store the marker county.
 
 # Feature 3: Pages 
 
 	Feature 3.1: The System shall create a Menu 
 		Feature 3.1.1: User can click on Account Profile Picture to go to Account page
-    		Feature 3.1.2: User can click on HOME to go to home page
-    		Feature 3.1.3: User can click on MY MARKERS to go to MY MARKERS page
+		Feature 3.1.2: User can click on HOME to go to home page
+		Feature 3.1.3: User can click on MY MARKERS to go to MY MARKERS page
 			Feature 3.1.3.1: System shall display all counties in SC
 			Feature 3.1.3.2: System shall display relevant icons above each county
 			Feature 3.1.3.3: System shall display the ratio of visited markers to all markers within each county.
 			Feature 3.1.3.4: System shall redirect to MARKER LIST when a county is clicked
-			    Feature 3.1.3.5: System shall query the clicked county from FireBase 
-    		Feature 3.1.4: User can click on PLAN ROUTE to go to PLAN ROUTE page
+				Feature 3.1.3.5: System shall query the clicked county from FireBase 
+		Feature 3.1.4: User can click on PLAN ROUTE to go to PLAN ROUTE page
 			Feature 3.1.4.1: System shall detect users current location
 			Feature 3.1.4.2: User shall be able to use current location as starting point
 			Feature 3.1.4.3: User shall be able to specify marker as endpoint
 			Feature 3.1.4.4: System shall be able to find shortest path from start to endpoint
-			    Feature 3.1.4.4.1: System shall be able to find shortest walking path
-			    Feature 3.1.4.4.2: System shall be able to find shortest driving path
-			    Feature 3.1.4.4.3: System shall be able to find shortest public transportation path
-    		Feature 3.1.5: User can click on WISHLIST to go to WISHLIST page
+				Feature 3.1.4.4.1: System shall be able to find shortest walking path
+				Feature 3.1.4.4.2: System shall be able to find shortest driving path
+				Feature 3.1.4.4.3: System shall be able to find shortest public transportation path
+		Feature 3.1.5: User can click on WISHLIST to go to WISHLIST page
 			Feature 3.1.5.1: System shall redirect user to MARKER LIST
 			Feature 3.1.5.2: System shall query the users wishlist from FireBase
-    		Feature 3.1.6: User can click on FRIENDS to go to FRIENDS page
-    		Feature 3.1.7: User can click on ACCOUNT to go to ACCOUNT page
-    		Feature 3.1.8: User can click on HELP to pull a brief tutorial on how to use the app.
-    		Feature 3.1.9: User can click outside of the menu to exit the menu bar.
+		Feature 3.1.6: User can click on FRIENDS to go to FRIENDS page
+		Feature 3.1.7: User can click on ACCOUNT to go to ACCOUNT page
+		Feature 3.1.8: User can click on HELP to pull a brief tutorial on how to use the app.
+		Feature 3.1.9: User can click outside of the menu to exit the menu bar.
 	Feature 3.2: The system shall display the user mini menu. 
 		Feature 3.2.1: The system shall display the username of the user. 
 		Feature 3.2.2: The system shall display the markers visited by the user from the total. 			
-                Feature 3.2.3: The system shall display user profile image of the user. 
-		Feature 3.2.3.1: The user shall be able to click on the profile image to go to the Account page. 
-	Feature 3.3.: The user goes to the map by clicking the right side of the screen. 
+		Feature 3.2.3: The system shall display user profile image of the user. 
+			Feature 3.2.3.1: The user shall be able to click on the profile image to go to the Account page. 
+	Feature 3.3: The user goes to the map by clicking the right side of the screen. 
 
 # Feature 4: User Profile
 
