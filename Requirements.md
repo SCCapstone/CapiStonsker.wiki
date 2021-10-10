@@ -6,7 +6,7 @@
 4. Feature 1.4: The user shall be able to find markers in a specified polygon.
 5. Feature 1.5: The user shall be able to find markers in a specified radius.
 6. Feature 1.6: The user shall be able to find markers in an enclosed area specified by the user.
-7. Feature 1.8: The system shall fly to user's current location.
+7. Feature 1.8: The system shall fly to user's current location upon opening the map.
     1. Feature 1.8.1: The system shall be able to display markers in flown location.
         1. Feature 1.8.1.1: The user shall be able to touch a marker to get a popup of the marker. 
             1. Feature 1.8.1.1.1: The system shall display the title of the marker in the popup.
@@ -17,24 +17,33 @@
         2. Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
 
-
-# Feature 2: Add navigation
-Feature 2.1: Create a menu bar
-> 2.1.1: User can click on Account Profile Picture to go to Account page
-> 2.1.2: User can click on HOME to go to home page
-Feature 2.2: Create the different pages
-Feature 2.3: Add routing to pages through the menu bar
-Feature 2.4: Add routing to pages through normal usage of the app (e.g. 
-
-# Feature 3: Connect to Firebase for backend
-## Feature 3.1: User authentication
-## Feature 3.2: Save marker data to backend
-### Feature 3.2.1: Figure out fetching data from Firebase; when can we grab some but not all data
-### Feature 3.2.2: Determine if it would be useful to store some data locally
-## Feature 3.3: Tracking individual user data
+## Feature 2: Connect to Firebase for backend
+    Feature 2.1: The user shall be to authenticate
+        Feature 2.1.1: The user shall be able to authenticate with a username
+        Featture
+    Feature 2.2: The System shall fetch data from Firebase
+    Feature 2.3: The System shall track user data
+    Feature 3.3: Tracking individual user data
 ### Feature 3.3.1: Confirming that a user has visited a location
 ### Feature 3.3.2: Allowing a user to create a wishlist
 ### Feature 3.3.3: Add accomplishments/ milestones
+
+
+
+# Feature 2: Menu
+
+1. Feature 2.1: Create a menu bar
+    2.1.1: User can click on Account Profile Picture to go to Account page
+    2.1.2: User can click on HOME to go to home page
+    2.1.3: User can click on MY MARKERS to go to MY MARKERS page
+    2.1.4: User can click on PLAN ROUTE to go to PLAN ROUTE page
+    2.1.5: User can click on WISHLIST to go to WISHLIST page
+    2.1.6: User can click on FRIENDS to go to FRIENDS page
+    2.1.7: User can click on ACCOUNT to go to ACCOUNT page
+    2.1.8: User can click on HELP to pull a brief tutorial on how to use the app.
+    2.1.9: User can click outside of the menu to exit the menu bar.
+
+
 
 # Feature 4: User profile
 ## 
