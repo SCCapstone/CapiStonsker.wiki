@@ -21,7 +21,7 @@
        		Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
 - The Home page 
-[https://github.com/SCCapstone/CapiStonsker/blob/main/Design/HomeScreen%20(1).pdf]
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/HomeScreen%20(1).pdf)
 
 # Feature 2: Firebase Data Storage Backend
 
