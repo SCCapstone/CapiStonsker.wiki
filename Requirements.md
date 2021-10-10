@@ -20,10 +20,10 @@
 
 
 # Feature 2: Add navigation
-## Feature 2.1: Create a menu bar
-## Feature 2.2: Create the different pages
-## Feature 2.3: Add routing to pages through the menu bar
-## Feature 2.4: Add routing to pages through normal usage of the app (e.g. 
+1. Feature 2.1: Create a menu bar
+2. Feature 2.2: Create the different pages
+3. Feature 2.3: Add routing to pages through the menu bar
+4. Feature 2.4: Add routing to pages through normal usage of the app (e.g. 
 
 # Feature 3: Connect to Firebase for backend
 ## Feature 3.1: User authentication
