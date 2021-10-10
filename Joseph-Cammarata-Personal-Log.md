@@ -1,4 +1,9 @@
-## September 27-OCT 04, 2021
+## October 04-10
+* 10/10: Worked with Ian to discuss how the Firebase platform would interface with the rest of the app. Discussed with group the requirements and added to requirements wiki the things we discussed. Created test app to mimic the functionality needed in the achievement part of the app. This functionality was mainly to provide ways to show what markers that users have already been to.
+
+* 10/08: Created a small python script to just filter the markers on the USC campus for testing. These were stored as a JSON file and added to the github repo.
+
+## September 27-  October 04, 2021
 * Generally worked on creating the flutter app and evaluated the notes for the UI as a group 
 
 ## September 20-27, 2021
