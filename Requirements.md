@@ -1,3 +1,5 @@
+[Find UI page designs here](https://github.com/SCCapstone/CapiStonsker/tree/main/Design)
+
 # Feature 1: Map
 
 	Feature 1.1: The system shall import map layer from google maps.
