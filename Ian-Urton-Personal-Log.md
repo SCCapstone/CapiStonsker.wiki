@@ -1,6 +1,6 @@
 # Week of:
 ## October 4, 2021
-I completed my personal research project implementing JSON import and Firebase writing/reading.
+I completed my personal research project implementing JSON import and Firebase writing/reading. I also added the PoC Issues based on the list of requirements.
 Research Repo: https://github.com/SCCapstone/research-milestone-Urton-Ian28
 ## September 27, 2021
 I met with Joe to discuss the overall design notes he created and researched wireframing sites for the Requirements milestone document. I also researched further into Flutter for the Research milestone.
