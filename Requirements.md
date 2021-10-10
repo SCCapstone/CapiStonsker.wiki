@@ -1,4 +1,5 @@
 [Find UI page designs here](https://github.com/SCCapstone/CapiStonsker/tree/main/Design)
+[Design page from the last milestone. We have page drawings and detailed feature/ routing descriptions here](https://github.com/SCCapstone/CapiStonsker/wiki/Design)
 
 # Feature 1: Map
 
