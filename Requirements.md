@@ -20,7 +20,7 @@
             		Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
        		Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
-- The Home page 
+- The Home page in Map View
 ![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/home_screen.png)
 
 # Feature 2: Firebase Data Storage Backend
