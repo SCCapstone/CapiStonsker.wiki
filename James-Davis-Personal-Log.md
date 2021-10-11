@@ -1,14 +1,14 @@
 # Week of (starting on):
 ## October 11, 2021
 * I created the [wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture) for the Architecture milestone.
-* I added the language, framework, IDE, libraries, service, APIs, and build managers we will be using for this project as well as a description for each and how we will use it. I also added an overview of all the tools we will be using and how they will work together.
-* I met with Matt and Joe on Mon Oct 11 to discuss the Architecture milestone and worked with them to assign tasks for the milestone to all 5 of us
+* I added the language, framework, IDE, libraries, service, APIs, and build managers we will be using for this project as well as a description for each and how we will use it to the aforementioned wiki page. I also added an overview of all the tools we will be using and how they will work together.
+* I met with Matt and Joe on Mon Oct 11 to discuss the Architecture milestone and worked with them to assign tasks for the milestone to all 5 of us. I laid out the Architecture wiki page to have space for everything that needs to go on it and created an issue where I assigned tasks to everyone for the week.
 ## October 4, 2021
 * I created hello world flutter apps from tutorials to learn flutter and dart
 * I used what I learned from creating tutorials to create a Local Historical Markers app with map and list pages, integrating the Google Maps API with some of the data we will be using for the final project
 * [Link to my personal repo for Research milestone](https://github.com/SCCapstone/research-milestone-jamesdavis12)
 * I started the requirements list for our app (Joe and Matt finalized the list for this milestone)
-* I designed some of the UI pages; marker list-expanded view (a follow-up to the design milestone since we handwrote our pages there; those are in the Design folder in our main branch and should be linked in the Requirements wiki as well
+* I a UI page; marker list-expanded view (Matt did most of them; this is a follow-up to the design milestone since we handwrote our pages there; those are in the Design folder in our main branch and are linked in the Requirements wiki as well)
 ## September 27, 2021
 * Nothing
 ## September 20, 2021
