@@ -1,7 +1,7 @@
 # Week of:
 
 ## October 10, 2021
-Created my research flutter app, created youtube video, and updated my personal repository. Created the proto.io design. Updated the repo with the updated design layouts in a wirebox layout. Created a majority of the requirements with Joe. 
+Created my research flutter app, created youtube video, and updated my personal repository [Research_app](https://github.com/SCCapstone/research-milestone-MattyD797). Created the proto.io design. Updated the repo with the updated design layouts in a wirebox layout. Created a majority of the requirements with Joe. 
 
 ## October 2, 2021
 Started exploring further flutter app development. Going through tutorials on UI chat development and utilizing google maps. Explored the utility of Mapmod. 
