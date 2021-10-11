@@ -1,5 +1,12 @@
 # Week of:
 ***
+## October 3, 2021
+- I finished my personal research project, made a recording, and uploaded the project and the video to my research github repository.
+- I was unable to meet up with the group in person today due to being out of town, but I was updated and involved through text messaging.
+***
+## September 26, 2021
+- I continued to read and experiment with Dart.
+***
 ## September 19, 2021
 - I created wiki pages for notes on the UI of WISHLIST and FRIENDS pages. These are notes for Joe, who will be sketching the pages this week. 
 ***
