@@ -26,6 +26,9 @@
 * 
 ## Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.
 * 
+
+Android studio has built-in emulators of several Android and IOS devices. Development of app will be tested on the IPhone 7 emulator for respective IOS operating devices and the Samsung Galaxy s10 emulator for android operating devices. These are the most popular devices for both systems as of October 11, 2021. 
+
 ## The Models for your app. These could be UML class diagrams, or just models with attributes (with type) and descriptions (in English).
 * 
 ## How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.
