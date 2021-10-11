@@ -18,7 +18,7 @@
            		            Feature 1.8.1.1.3: The system shall display the distance of the marker in the popup.
           		            Feature 1.8.1.1.4: The system shall display the favorites icon (heart) of the marker in the popup.
             		    Feature 1.8.1.1.5: The user shall be able to touch a marker's popup to go to marker's details page.
-       		Feature 1.8.2: The system shall be able to display user's current location with a person icon.
+        Feature 1.8.2: The system shall be able to display user's current location with a person icon.
 
 - The Home page in Map View
 ![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/home_screen.png)
