@@ -8,7 +8,7 @@
 * I used what I learned from creating tutorials to create a Local Historical Markers app with map and list pages, integrating the Google Maps API with some of the data we will be using for the final project
 * [Link to my personal repo for Research milestone](https://github.com/SCCapstone/research-milestone-jamesdavis12)
 * I started the requirements list for our app (Joe and Matt finalized the list for this milestone)
-* I a UI page; marker list-expanded view (Matt did most of them; this is a follow-up to the design milestone since we handwrote our pages there; those are in the Design folder in our main branch and are linked in the Requirements wiki as well)
+* I made the wireframe/UI for a page in our app; marker list-expanded view (Matt did most of them; this is a follow-up to the design milestone since we handwrote our pages there; those are in the Design folder in our main branch and are linked in the Requirements wiki as well)
 ## September 27, 2021
 * Nothing
 ## September 20, 2021
