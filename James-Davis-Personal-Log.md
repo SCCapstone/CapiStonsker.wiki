@@ -1,4 +1,8 @@
-# Week of:
+# Week of (starting on):
+## October 11, 2021
+* I created the [wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture) for the Architecture milestone.
+* I added the language, framework, IDE, libraries, service, APIs, and build managers we will be using for this project as well as a description for each and how we will use it. I also added an overview of all the tools we will be using and how they will work together.
+* I met with Matt and Joe on Mon Oct 11 to discuss the Architecture milestone and worked with them to assign tasks for the milestone to all 5 of us
 ## October 4, 2021
 * I created hello world flutter apps from tutorials to learn flutter and dart
 * I used what I learned from creating tutorials to create a Local Historical Markers app with map and list pages, integrating the Google Maps API with some of the data we will be using for the final project
