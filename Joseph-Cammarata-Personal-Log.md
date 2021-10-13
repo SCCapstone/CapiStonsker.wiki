@@ -1,3 +1,6 @@
+## October 10-17
+* 10/13: Met with James and Matt and Lauren and discussed the entire backend architecture of the app. We determined making the user object the centerpiece with all the information would be the best route. Also assigned roles for the rest of the semester.
+
 ## October 04-10
 * 10/10: Created YouTube Video displaying and explaining the functionality of my app. Published repo of app: https://github.com/SCCapstone/research-milestone-JoeCamm
 
