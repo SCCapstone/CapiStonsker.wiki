@@ -118,7 +118,7 @@ click [here](https://pub.dev/) to search for a flutter library
 
 ## How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.
 
-* 
+* We will maintain state in memory. The database is purely a carrier for the information. There really will not be the need of a state beyond the state of the map view versus the list view. These two views can be the two states of our app held locally. These will both just reflect the data from the database so the database will remain stateless.
 
 ## If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.
 
