@@ -134,26 +134,45 @@ click [here](https://pub.dev/) to search for a flutter library
 
 
 
-# What each of us will work on
+# What each of us will work on this semester (this is reflected in our PoC issues)
 
 
 
 ## Matt
 
-* 
+* Add searching functionality to map and list pages
+* Figuring out distance between current location and closest marker
+* Continually check to see which marker is nearest (work with Joe)
+* Sort and display closest markers on marker list page
 
 ## Lauren
 
-* 
+* Add login functionality/ Implement user authentication in firebase
+* Implement new user account creation
+* Create user account page
+* Create user object in Firebase (work with Ian)
+* Determine how to store user data in Firebase and fetch and display the data in the app
 
 ## James
 
-* 
+* Get markers to display on map using Google Maps API
+* Implement route planning/ navigation
+* Create custom marker preview pane when a user clicks on a marker
+* Create marker detail page with detailed marker information
+* Implement buttons to allow a user to save a marker or add it to the wishlist
 
 ## Ian
 
-* 
+* Build .apk for release
+* Automatically add a marker to a user's my markers list once a user visits it
+* Implement adding markers to a wishlist
+* Create firebase objects, work with Lauren on user authentication
+* Work with Joe to determine what data we will store locally and how often we will fetch data
 
 ## Joe
 
-* 
+* Continually check to see which marker is nearest (work with Matt)
+* Add sidebar menu + navigation
+* Get current GPS location
+* Create achievements page and implement achievement tracking
+* Work with Ian to determine what data we will store locally and how often we will fetch data
