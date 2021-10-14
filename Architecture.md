@@ -108,7 +108,7 @@ click [here](https://pub.dev/) to search for a flutter library
 
 ## **Release**: How will you create and deliver a binary to testers? The testers include us (the teachers of this class, when we grade your app). You must deliver a simple to install app: double-click to install.
 
-Flutter is a multiplatform development toolkit, so we will be delivering both an Android and iOS binary to test. For Android, we will upload the built .apk to the GitHub Release. For iOS, we will release it on TestFlight and send email invitations.
+Flutter is a multiplatform development toolkit, so we will be delivering both an Android and iOS binary to test. For Android, we will upload the built .apk to the GitHub Release. For iOS, we will release it on TestFlight and send email invitations. Each release will need to be built to be suitable for distribution.
 
 ## Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.
 
