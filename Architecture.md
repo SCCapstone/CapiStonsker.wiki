@@ -1,31 +1,30 @@
 # Tools we will use
 
 
-## Tools overview
+## Tools Overview
 
-* This will be a hybrid mobile app, written in Dart using the Flutter framework. We will use the MapBox API, built on top of Google maps, along with several MapBox-related flutter libraries, to integrate maps, routing, and GPS functionality into our app. We will use Google firebase's real-time database for cloud data and firebase authentication for user accounts. We will also use some UI libraries, such as material.dart, widgets.dart, and cupertine.dart to enhance the UI of our app and navigate.dart will be used to pass object from one page to another as we navigate to ensure we are displaying the proper user-specific data.
+This will be a hybrid mobile app, written in Dart using the Flutter framework. We will use the MapBox API, built on top of Google maps, along with several MapBox-related flutter libraries, to integrate maps, routing, and GPS functionality into our app. We will use Google firebase's real-time database for cloud data and firebase authentication for user accounts. We will also use some UI libraries, such as material.dart, widgets.dart, and cupertine.dart to enhance the UI of our app and navigate.dart will be used to pass object from one page to another as we navigate to ensure we are displaying the proper user-specific data.
 
 
 ## Language
 
 
 ### Dart
-* Dart is Google's object-oriented language that is used to create flutter apps
+Dart is Google's object-oriented language that is used to create flutter apps
 
 
 ## Framework
 
 
 ### Flutter
-* Flutter is Google's hybrid app framework
-* We will use flutter to build an app that will compile natively on both Android and iOS platforms
+Flutter is Google's hybrid app framework, which we will use to build an app that will compile natively on both Android and iOS platforms.
 
 
 ## IDE
 
 
 ### Android Studio
-* We have chosen Android Studio because of its built-in integration with the flutter app framework as well as the ease of testing our app through mobile phone emulators
+We have chosen Android Studio because of its built-in integration with the flutter app framework as well as the ease of testing our app through mobile phone emulators.
 
 
 ## Libraries
@@ -109,11 +108,11 @@ click [here](https://pub.dev/) to search for a flutter library
 
 ## **Release**: How will you create and deliver a binary to testers? The testers include us (the teachers of this class, when we grade your app). You must deliver a simple to install app: double-click to install.
 
-* 
+Flutter is a multiplatform development toolkit, so we will be delivering both an Android and iOS binary to test. For Android, we will upload the built .apk to the GitHub Release. For iOS, we will release it on TestFlight and send email invitations.
 
 ## Are you using Virtual Machines (vmware, vbox, etc) or Containers (docker) for development? If so, explain.
 
-* Android studio has built-in emulators of several Android and IOS devices. Development of app will be tested on the IPhone 7 emulator for respective IOS operating devices and the Samsung Galaxy s10 emulator for android operating devices. These are the most popular devices for both systems as of October 11, 2021. 
+Android Studio has built-in emulators of several Android and iOS devices. Development of app will be tested on the iPhone 7 emulator for respective iOS operating devices and the Samsung Galaxy s10 emulator for Android operating devices. These are the most popular devices for both systems as of October 11, 2021. 
 
 ## The Models for your app. These could be UML class diagrams, or just models with attributes (with type) and descriptions (in English).
 
@@ -121,7 +120,7 @@ click [here](https://pub.dev/) to search for a flutter library
 
 ## How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.
 
-* We will maintain state in memory. The database is purely a carrier for the information. There really will not be the need of a state beyond the state of the map view versus the list view. These two views can be the two states of our app held locally. These will both just reflect the data from the database so the database will remain stateless.
+We will maintain state in memory. The database is purely a carrier for the information. There really will not be the need of a state beyond the state of the map view versus the list view. These two views can be the two states of our app held locally. These will both just reflect the data from the database so the database will remain stateless.
 
 ## If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.
 
