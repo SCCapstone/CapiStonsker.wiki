@@ -2,9 +2,6 @@
 
 - [Team Organization](https://github.com/SCCapstone/CapiStonsker/wiki/Team-Organization)
 - [Project Description](https://github.com/SCCapstone/CapiStonsker/wiki/Project-Description)
-- [Design](https://github.com/SCCapstone/CapiStonsker/wiki/Design)
-- [Requirements](https://github.com/SCCapstone/CapiStonsker/wiki/Requirements)
-- [Architecture](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture)
 
 # Logs
 
@@ -13,6 +10,17 @@
 - [James Davis](https://github.com/SCCapstone/CapiStonsker/wiki/James-Davis-personal-log)
 - [Ian Urton](https://github.com/SCCapstone/CapiStonsker/wiki/Ian-Urton-Personal-Log)
 - [Joe Cammarata](https://github.com/SCCapstone/CapiStonsker/wiki/Joseph-Cammarata-Personal-Log)
+
+# Ethical, Legal, and Security considerations
+- [Ethical Issues](https://github.com/SCCapstone/CapiStonsker/wiki/Ethical-Issues)
+- [Legal Issues](https://github.com/SCCapstone/CapiStonsker/wiki/Legal-Issues)
+- [Security Issues](https://github.com/SCCapstone/CapiStonsker/wiki/Security-Issues)
+
+# Design, Requirements, and Architecture
+
+- [Design](https://github.com/SCCapstone/CapiStonsker/wiki/Design)
+- [Requirements](https://github.com/SCCapstone/CapiStonsker/wiki/Requirements)
+- [Architecture](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture)
 
 # Personas
 
