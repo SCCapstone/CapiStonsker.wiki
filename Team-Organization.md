@@ -16,6 +16,14 @@
      1217 College St
      Columbia, SC 29201
 
+- Alternate in-person locations:
+
+     Carolina Cafe
+
+     Immaculate Consumption
+
+     Azalea Coffee Shop
+
 - Online (i.e. Transportation, emergency meetings, other extenuating circumstances):
 
      [Zoom](https://us04web.zoom.us/j/78048534396?pwd=MFcxUXMzSHN0TFhqaWNqcnRLeFlTZz09)
