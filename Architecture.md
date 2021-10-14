@@ -55,8 +55,11 @@ click [here](https://pub.dev/) to search for a flutter library
 ### geolocator.dart
 * We will use this library to get the user's current location and perform other basic GPS functionality in our app
 
-### firebase.dart
-* Firebase will be the backend for our app, where we store all user and map data, so we will need the firebase library to access all database and data storage functionality
+### firebase_core.dart
+* Firebase will be the backend for our app, where we store all user and map data. This core library is used to establish connections to the associated Firebase.
+
+### cloud_firestore.dart
+* We will need the firebase library to access all database and data storage functionality. This library handles writing and reading from Cloud Firestore, which is Firebase's database/storage service. 
 
 ### firebase_auth_oauth.dart
 * We will use this library for user authentication
@@ -73,8 +76,8 @@ click [here](https://pub.dev/) to search for a flutter library
 
 
 ### Google Firebase
-* We will use Google Firebase for user authentication services
-* We will also store our data in Firebase, including user account information, map and marker data, and user preferences/ saved locations, etc
+* We will use Google Firebase Authentication for user authentication services
+* We will also store our data in Firebase through its Cloud Firestore functionality, including user account information, map and marker data, and user preferences/ saved locations, etc.
 
 
 ## APIs
@@ -122,11 +125,25 @@ click [here](https://pub.dev/) to search for a flutter library
 
 ## If you are using a db-backend (say firebase) then include the Database schema: set of tables/documents with list of attributes and their types.
 
-* 
+* Markers: This collection stores all of the marker information.
+  * Each document in this collection is a unique Marker with the following fields:
+    * Name (String)
+    * Relative Location (String)
+    * Description (String)
+    * GPS Coordinates (Array of 2 Numbers)
+    * County (String)
+* A collection is created for each unique user using their username as the collections name. Firebase Authentication handles username and password storage, so this collection is used to store a user's associated Marker lists.
+  * The first layer after a collection must be documents, so each user collection has a document called "lists".
+    * Two collections called "wishlist" and "visited" are contained in the "lists" document.
+      * Each document in these collections is a Marker with the same field as in the "Markers" collection.
+      * These collections will also hold a document called "dummy", with the same fields as a Marker. Each String field is "dummy" and the number array for GPS is [0,0]. This document exists because Cloud Firestore will automatically clean up empty collections, so a dummy document is created to allow the lists to persist even if technically "empty".
 
 ## List of common queries you expect will be needed. Do any of them need to join tables?
 
-* 
+Commonly Needed Queries:
+* Filter "Markers" by a specified county.
+* Query a user's "visited" collection for contained Markers excluding the "dummy" document.
+* Query a user's "wishlist" collection for contained Markers excluding the "dummy" document.
 
 ## The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
 
