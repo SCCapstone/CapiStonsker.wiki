@@ -1,4 +1,4 @@
-## Identify any security issues raised by your software. For example:
+## Identify any security issues raised by your software.
 
 
 ### Identify sensitive information kept by your software.
