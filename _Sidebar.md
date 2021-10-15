@@ -23,6 +23,9 @@
 - [Requirements](https://github.com/SCCapstone/CapiStonsker/wiki/Requirements)
 - [Architecture](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture)
 
+# Source-Control
+- [Practice Repo](https://github.com/MattyD797/CapiStonkerSourceControl)
+
 # Personas
 
 - [Persona 1: Jazarah Clarkson](https://github.com/SCCapstone/CapiStonsker/wiki/Persona-1:-Jazarah-Clarkson)
