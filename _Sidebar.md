@@ -25,6 +25,7 @@
 
 # Source-Control
 - [Practice Repo](https://github.com/MattyD797/CapiStonkerSourceControl)
+- [Procedure to push and pull](https://github.com/SCCapstone/CapiStonsker/wiki/Git:-Procedure-to-push-and-pull)
 
 # Personas
 
