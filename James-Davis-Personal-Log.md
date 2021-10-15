@@ -7,6 +7,8 @@
 * I met with Matt and Joe on Mon Oct 11 to discuss the Architecture milestone and worked with them to assign tasks for the milestone to all 5 of us. I laid out the Architecture wiki page to have space for everything that needs to go on it and created an issue where I assigned tasks to everyone for the week.
 * I met with Joe on Wed Oct 13 to discuss our approach for designing the app in more detail
 * I created issues for all major tasks for the [Source Control](https://capstone.cse.sc.edu/milestone/source-control/) and [Ethical, Legal, and Security Considerations](https://capstone.cse.sc.edu/milestone/ethical/) milestones
+* I wrote the [Ethical Issues](https://github.com/SCCapstone/CapiStonsker/wiki/Ethical-Issues) wiki page for the [Ethical, Legal, and Security Considerations](https://capstone.cse.sc.edu/milestone/ethical/) milestone
+* I uploaded code, made a pull request, approved someone else's pull request, resolved a merge conflict, and other tasks needed for the [Source Control](https://capstone.cse.sc.edu/milestone/source-control/) milestone
 ## October 4, 2021
 * I created hello world flutter apps from tutorials to learn flutter and dart
 * I used what I learned from creating tutorials to create a Local Historical Markers app with map and list pages, integrating the Google Maps API with some of the data we will be using for the final project
