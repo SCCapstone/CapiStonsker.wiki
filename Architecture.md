@@ -116,7 +116,7 @@ Android Studio has built-in emulators of several Android and iOS devices. Develo
 
 ## The Models for your app. These could be UML class diagrams, or just models with attributes (with type) and descriptions (in English).
 
-![UML](UML.png)
+![UML](https://github.com/SCCapstone/CapiStonsker/blob/main/UML.png)
 
 ## How will your app maintain state? in memory? or database? or both? Note this in your Model Classes.
 
