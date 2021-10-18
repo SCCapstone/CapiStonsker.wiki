@@ -1,4 +1,6 @@
 # Week of:
+## October 11, 2021
+For the architecture milestone, I completed the list of services, the delivery method, and database schema creation portions. I also met with James, Matt, and Lauren and began working on future milestones. During this meeting I created the security issues wiki page and we walked through the GitHub requirements for the Source Control milestone.
 ## October 4, 2021
 I completed my personal research project implementing JSON import and Firebase writing/reading. I also added the PoC Issues based on the list of requirements.
 Research Repo: https://github.com/SCCapstone/research-milestone-Urton-Ian28
