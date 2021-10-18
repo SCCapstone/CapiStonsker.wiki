@@ -1,5 +1,10 @@
 # Week of:
 ***
+October 10, 2021
+- I met with Matt, James, and Ian to discuss upcoming milestones. Matt and I taught James and Ian how to use Git for source control.
+- I checked our libraries listed in the architecture wiki against our requirements, and added as necessary.
+- I linked our updated design pages to the architecture wiki. I named views and described them briefly using planned widget types and functions.
+***
 ## October 3, 2021
 - I finished my personal research project, made a recording, and uploaded the project and the video to my research github repository.
 - I was unable to meet up with the group in person today due to being out of town, but I was updated and involved through text messaging.
