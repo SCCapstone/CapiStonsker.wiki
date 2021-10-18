@@ -70,6 +70,9 @@ click [here](https://pub.dev/) to search for a flutter library
 ### navigate.dart
 * This library allows us to pass object data when routing between pages, which will be helpful when navigating to user-specific pages with custom lists, such as the user's wishlist, visited markers, or saved markers pages, so we can display only the appropriate marker information based on the user
 
+### awesome_notifications.dart
+* This library allows us to integrate notifications using flutter. This will be helpful in terms of alerting the user to friend requests, or letting them know that they have reached a new marker.
+
 
 ## Services
 
