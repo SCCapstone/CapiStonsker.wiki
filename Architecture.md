@@ -148,8 +148,70 @@ Commonly Needed Queries:
 * Query a user's "wishlist" collection for contained Markers excluding the "dummy" document.
 
 ## The Views of your app: name, describe. Embed the images from your Design Milestone. Typically, one page in the app is composed of multiple View elements.
+## Home Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/home_screen.png)
+### Views and Descriptions:
+- Header (Search Bar): Appbar using a text field of some kind (FormField or similar) to allow user to input and search
+- Marker Desc.: Pop-up text box describing highlighted marker
+- Unseen Marker, Visited Marker, Multiple Marker: Icons located on map that point out markers
+- Menu Button: Icon that expands menu
+- Marker list button: Icon that expands marker list
+- Map: Uses API to display map
 
-* 
+## Markers List Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/marker_list.png)
+### Views and Descriptions:
+- Header (Search Bar): Appbar using a text field to allow user input
+- Filters: Buttons that can be selected to filter marker results
+- Marker List: Individually contained areas with marker name, photo, and distance in a scrollable list
+- Menu button, home button: Icons that are used to navigate to other pages
+
+## Expanded Marker List View
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/marker_list_expanded.png)
+### Views and Descriptions:
+- Header (Search Bar): Appbar using a text field to allow user input
+- Filters: Buttons that can be selected to filter marker results
+- Marker List extended: Individually contained areas with marker name, photo, description, ability to favorite, and ability to view on map
+- Marker list button, home button: Icons that are used to navigate to other pages
+
+## Menu Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/menu.png)
+### Views and Descriptions:
+- Menu area: Contained space covering 2/3rds of the screen for the menu
+- Menu Header: Contains an icon of the user's profile, as well as user profile information in text, if the user is logged in. the profile icon navigates to the profile page
+- Menu List: List of clickable pages, each navigates to said page.
+- Sign in/out button: button that changes based on if the user is signed in or not. Will take user to sign in page
+
+## My Markers Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/my_markers.png)
+### Views and Descriptions:
+- Header: Appbar that displays the name of the page
+- Search bar: text field that allows the user to input data
+- Visited Markers: Contains photo and name of marker. Will navigate to marker list page
+- Achievements: Scrollable list of visited markers
+- Menu button, Home button: Icons that are used to navigate to other pages
+
+## Plan Route Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/plan_route.png)
+### Views and Descriptions:
+- Header (Search Bar): Appbar using a text field to allow user input
+- Route Planner: Contains two text fields to take in user input of start location and end location
+- Map: Uses API to display map
+- Menu button, marker list button: Icons that are used to navigate to other pages
+
+## Friends Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/friends.png)
+### Views and Descriptions:
+- Header (Search Bar): Appbar using a text field to allow user input
+- Friends' profiles: Contains friend profile picture, name, and list of markers that they have visited
+- Profiles: scrollable list of friend's profiles
+
+## Profile Page
+![image](https://github.com/SCCapstone/CapiStonsker/blob/main/Design/profile.png)
+### Views and Descriptions:
+- Header: Appbar with page name, user icon, name, buttons to edit, and icon for markers badge
+- Profile: Scrollable list with text and clickable links to user-specific pages (My Markers)
+- Search Bar: text field to allow user input
 
 
 
