@@ -1,5 +1,8 @@
+## October 17-24
+* 10/19: Looked for a style guideline to use for our project. I ended up using a link provided from dart.dev because it aligns with the style in the google flutter tutorials.
+
 ## October 10-17
-*10/13: Added state features to Architecture Issues after discussing with the group earlier.
+* 10/13: Added state features to Architecture Issues after discussing with the group earlier.
 
 * 10/13: Met with James and Matt and Lauren and discussed the entire backend architecture of the app. We determined making the user object the centerpiece with all the information would be the best route. Also assigned roles for the rest of the semester.
 
