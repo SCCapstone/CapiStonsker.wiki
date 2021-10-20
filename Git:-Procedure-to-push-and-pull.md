@@ -9,8 +9,8 @@ Thanks Matt (copied from issue #51)
 6. Create new branch with git checkout -b "<BRANCHNAME>"
 Go back to main branch: git checkout main
 7.  Edit code
-8.  run git add <Filename you edited>
-9.  git commit -m "<COMMENT WHAT YOU DID>"
+8.  run git add Filename_you_edited
+9.  git commit -m "COMMENT WHAT YOU DID"
 10. git push
 11. make new pull request on github.
 12. git branch -d branch_name to delete from terminal
