@@ -9,7 +9,7 @@ Thanks Matt (copied from issue #51)
 6. Create new branch with git checkout -b "<BRANCHNAME>"
 Go back to main branch: git checkout main
 7.  Edit code
-8.  run git add Filename_you_edited
+8.  run git add Filename_you_edited or git add . to add all files
 9.  git commit -m "COMMENT WHAT YOU DID"
 10. git push
 11. make new pull request on github.
