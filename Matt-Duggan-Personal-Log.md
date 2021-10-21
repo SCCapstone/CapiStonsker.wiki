@@ -1,5 +1,11 @@
 # Week of:
 
+## October 24, 2021
+Taught Joe proper git procedure. Created .gitignore file. Researched mapping code to select points by different shapes. 
+
+## October 17, 2021
+Taught James and Ian proper git procedure [#51](https://github.com/SCCapstone/CapiStonsker/issues/51). 
+
 ## October 10, 2021
 Created my research flutter app, created youtube video, and updated my personal repository [Research_app](https://github.com/SCCapstone/research-milestone-MattyD797). Created the proto.io design. Updated the repo with the updated design layouts in a wirebox layout. Created a majority of the requirements with Joe. 
 
