@@ -1,6 +1,7 @@
 # Week of (starting on):
 ## October 18, 2021
-* 
+* I committed code from my demo app into the repo
+* I worked with my teammates to ensure we were on track with all tasks for the source control milestone
 ## October 11, 2021
 * I created the [wiki page](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture) for the Architecture milestone.
 * I added the language, framework, IDE, libraries, service, APIs, and build managers we will be using for this project as well as a description for each and how we will use it to the aforementioned wiki page. I also added an overview of all the tools we will be using and how they will work together.
