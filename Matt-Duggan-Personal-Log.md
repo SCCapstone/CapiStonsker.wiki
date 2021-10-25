@@ -1,7 +1,7 @@
 # Week of:
 
 ## October 24, 2021
-Taught Joe proper git procedure. Created .gitignore file. Researched mapping code to select points by different shapes. 
+Taught Joe proper git procedure. Created .gitignore file. Researched mapping code to select points by different shapes. Edited the aesthetics and layout of the readme. 
 
 ## October 17, 2021
 Taught James and Ian proper git procedure [#51](https://github.com/SCCapstone/CapiStonsker/issues/51). 
