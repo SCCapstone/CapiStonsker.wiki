@@ -1,5 +1,9 @@
+## October 24-31
+
 ## October 17-24
 * 10/19: Looked for a style guideline to use for our project. I ended up using a link provided from dart.dev because it aligns with the style in the google flutter tutorials.
+
+* 10/24: Used the git source control and merged, made pull requests and resolved merge conflicts on github with the group.
 
 ## October 10-17
 * 10/13: Added state features to Architecture Issues after discussing with the group earlier.
