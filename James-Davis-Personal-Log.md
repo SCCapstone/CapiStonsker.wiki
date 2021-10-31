@@ -1,4 +1,8 @@
 # Week of (starting on):
+## November 1, 2021
+* 
+## October 25, 2021
+* Nothing
 ## October 18, 2021
 * I committed code from my demo app into the repo
 * I worked with my teammates to ensure we were on track with all tasks for the source control milestone
