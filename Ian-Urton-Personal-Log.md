@@ -1,4 +1,10 @@
 # Week of:
+## November 1, 2021
+
+## October 25, 2021
+No work was done on the project because we were ahead on milestones.
+## October 18, 2021
+Continued to learn proper git procedure from Matt and fulfilled the Source Control milestone.
 ## October 11, 2021
 For the architecture milestone, I completed the list of services, the delivery method, and database schema creation portions. I also met with James, Matt, and Lauren and began working on future milestones. During this meeting I created the security issues wiki page and we walked through the GitHub requirements for the Source Control milestone.
 ## October 4, 2021
