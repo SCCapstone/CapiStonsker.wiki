@@ -1,5 +1,8 @@
 # Week of:
 
+## October 30, 2021
+Edited the gitignore file. Deleted binary files. 
+
 ## October 24, 2021
 Taught Joe proper git procedure. Created .gitignore file. Researched mapping code to select points by different shapes. Edited the aesthetics and layout of the readme. 
 
