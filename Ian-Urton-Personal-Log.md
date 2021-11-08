@@ -1,6 +1,6 @@
 # Week of:
 ## November 1, 2021
-
+Working to initialize Firebase with our determined database schemas and Marker values for testing. Some issues in my research implementation arose when transitioning to our team project, so I have been attempting to debug those.
 ## October 25, 2021
 No work was done on the project because we were ahead on milestones.
 ## October 18, 2021
