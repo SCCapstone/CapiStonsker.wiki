@@ -1,5 +1,8 @@
 # Week of:
 
+## November 6, 2021
+Finally found the default flutter gitignroe file and pushes seem to be working on a clean install. I added Mapbox to the map layers. Then, I started to object orient our code. 
+
 ## October 30, 2021
 Edited the gitignore file. Deleted binary files. 
 
