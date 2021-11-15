@@ -1,4 +1,6 @@
 # Week of:
+## November 8, 2021
+Continuing to have errors, I will be meeting with people soon to resolve these.
 ## November 1, 2021
 Working to initialize Firebase with our determined database schemas and Marker values for testing. Some issues in my research implementation arose when transitioning to our team project, so I have been attempting to debug those.
 ## October 25, 2021
