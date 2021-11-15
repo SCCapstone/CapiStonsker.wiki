@@ -1,5 +1,8 @@
 # Week of:
 
+## November 13, 2021
+Meeting with Ian on how to add marker list to mapbox. 
+
 ## November 6, 2021
 Finally found the default flutter gitignroe file and pushes seem to be working on a clean install. I added Mapbox to the map layers. Then, I started to object orient our code. 
 
