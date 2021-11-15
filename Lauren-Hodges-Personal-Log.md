@@ -1,5 +1,17 @@
 # Week of:
 ***
+## November 6, 2021
+- Continued work on POC
+***
+## October 31, 2021
+- Started elementary work on POC work assigned to me.
+***
+## October 24, 2021
+- Nothing.
+***
+## October 17, 2021
+- Completed the Source Control milestone.
+***
 ## October 10, 2021
 - I met with Matt, James, and Ian to discuss upcoming milestones. Matt and I taught James and Ian how to use Git for source control.
 - I checked our libraries listed in the architecture wiki against our requirements, and added as necessary.
