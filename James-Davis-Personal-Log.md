@@ -1,6 +1,10 @@
 # Week of (starting on):
+## November 15, 2021
+* I met with Matt and Ian to plan the next few weeks of dev work
+## November 8, 2021
+* I met with Matt to discuss the organization of code and test what we already have
 ## November 1, 2021
-* 
+* Nothing
 ## October 25, 2021
 * Nothing
 ## October 18, 2021
