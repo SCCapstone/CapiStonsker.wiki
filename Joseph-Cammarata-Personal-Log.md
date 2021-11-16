@@ -1,5 +1,9 @@
+## November 7-14
+* 11/10: Pulled and tried to understand what changes have been made to the app. Thought about how I would integrate the elements of my test application. Began creating a sample application mainly just to do all of the issues I have been assigned. Planning to then integrate each component as needed once the app has a little more of a framework around it.
+
 ## October 31- November 7
- 11/02: Worked on POC bottom bar.
+* 11/02: Worked on POC bottom bar.
+* 11/05: Discussed with James the details of moving forward with the App. Discussed challenges using source control and flutter. 
 
 ## October 24-31
 * No work completed
