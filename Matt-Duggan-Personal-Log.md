@@ -1,7 +1,7 @@
 # Week of:
 
 ## November 13, 2021
-Meeting with Ian on how to add marker list to mapbox. 
+Meeting with Ian on how to add marker list to mapbox. Met with James to construct [pull request](https://github.com/SCCapstone/CapiStonsker/pull/86) containing buttons and a basic home screen. 
 
 ## November 6, 2021
 Finally found the default flutter gitignroe file and pushes seem to be working on a clean install. I added Mapbox to the map layers. Then, I started to object orient our code. 
