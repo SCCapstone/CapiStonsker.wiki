@@ -1,4 +1,8 @@
+## October 31- November 7
+ 11/02: Worked on POC bottom bar.
+
 ## October 24-31
+* No work completed
 
 ## October 17-24
 * 10/19: Looked for a style guideline to use for our project. I ended up using a link provided from dart.dev because it aligns with the style in the google flutter tutorials.
