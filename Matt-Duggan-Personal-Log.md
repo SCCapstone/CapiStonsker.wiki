@@ -1,5 +1,8 @@
 # Week of:
 
+## November 21, 2021
+Created functionality of the drawer. Met with James and Joe on map page layout issues with AppBar and bottom buttons. Coded the search bar and button layout. UI of the mapbox with appbar and buttons. 
+
 ## November 13, 2021
 Meeting with Ian on how to add marker list to mapbox. Met with James to construct [pull request](https://github.com/SCCapstone/CapiStonsker/pull/86) containing buttons and a basic home screen. 
 
