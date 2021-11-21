@@ -1,6 +1,13 @@
 # Week of (starting on):
+## November 22, 2021
+* 
 ## November 15, 2021
 * I met with Matt and Ian to plan the next few weeks of dev work
+* I added buttons to the home page
+* I worked with Joe and Matt to add functionality to the buttons and a basic side menu
+* I added a marker list page to the project
+* I met with Matt and Joe to discuss our plan of development moving forward
+* I reviewed and merged several pull requests from different team members
 ## November 8, 2021
 * I met with Matt to discuss the organization of code and test what we already have
 ## November 1, 2021
