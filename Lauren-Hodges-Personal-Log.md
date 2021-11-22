@@ -1,5 +1,10 @@
 # Week of:
 ***
+## November 13, 2021
+- Unable to meet with team this week because I had the flu
+- Gained access to firebase from Ian
+- Started implementing research to work on account creation with firebase integration
+***
 ## November 6, 2021
 - Continued work on POC
 ***
