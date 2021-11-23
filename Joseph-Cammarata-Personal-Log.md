@@ -1,3 +1,10 @@
+## November 14-21
+* 11/19: Further worked on implementing the GPS positioning into the dart file and polished the achievements page I had in the past.
+
+* 11/18: Worked with Matt and James to implement the side menu drawer into the bottom bar. We also discussed adding a new state to represent the menu page that way we would not have to keep track of all the times we pop in and out of navigation page. This was really helpful because it solidified how we would be moving between pages in our app.
+
+* 11/15: Created the bottom app bar and changed the aesthetic qualities to match the app. I also changed the framework of my file organization by making a test file that was a .dart file that functioned as main but created a small application that just tested all the functionality I was trying to add. This helped test without adding directly to our file until I was ready.
+
 ## November 7-14
 * 11/10: Pulled and tried to understand what changes have been made to the app. Thought about how I would integrate the elements of my test application. Began creating a sample application mainly just to do all of the issues I have been assigned. Planning to then integrate each component as needed once the app has a little more of a framework around it.
 
