@@ -1,6 +1,10 @@
 # Week of (starting on):
 ## November 22, 2021
-* 
+* I added a login page to the app
+* I researched user authentication and geolocator libraries
+* I reviewed and merged a big pull request from Ian incorporating markers pulled from Firebase
+* I created an issue to get us working on the PoC demo
+* I closed completed PoC issues and added notes/ helpful links to pending PoC issues
 ## November 15, 2021
 * I met with Matt and Ian to plan the next few weeks of dev work
 * I added buttons to the home page
