@@ -1,4 +1,6 @@
 # Week of:
+## November 22, 2021
+I implemented the database list import, as well as creation of map markers for each of the Marker database entries. I also created the small pop-up box when clicking on the map marker and the full information page linked to from there and the marker list page. Additionally, I added the ability to 'favorite' a Marker, adding it to a wishlist which is also displayed on the Wishlist page.
 ## November 15, 2021
 I met with group members to debug and resolve the issues I was having, turned out to be related to the emulator. I uploaded all of our initial Marker data to Firebase and confirmed that the app would be able to read data from Firebase. I began working to create a separate Widget which would allow the database request to be used more commonly across the app. 
 ## November 8, 2021
