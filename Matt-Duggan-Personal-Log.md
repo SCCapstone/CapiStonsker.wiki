@@ -1,5 +1,8 @@
 # Week of:
 
+## November 27, 2021
+Added functionality of search bar and met with James to work on POC criteria.
+
 ## November 21, 2021
 Created functionality of the drawer. Met with James and Joe on map page layout issues with AppBar and bottom buttons. Coded the search bar and button layout. UI of the mapbox with appbar and buttons. 
 
