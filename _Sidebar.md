@@ -23,7 +23,7 @@
 - [Requirements](https://github.com/SCCapstone/CapiStonsker/wiki/Requirements)
 - [Architecture](https://github.com/SCCapstone/CapiStonsker/wiki/Architecture)
 
-# Source-Control
+# Source Control
 - [Practice Repo](https://github.com/MattyD797/CapiStonkerSourceControl)
 - [Procedure to push and pull](https://github.com/SCCapstone/CapiStonsker/wiki/Git:-Procedure-to-push-and-pull)
 
