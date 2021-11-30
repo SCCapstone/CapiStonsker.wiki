@@ -1,3 +1,8 @@
+## November 21-28
+* 11/27: Worked on how the side menu and navigator interfaced and popped pages. Added a new icon to bottom bar to represent the map. Clicked and tested the apps flow to consider what changes to make. Planning on implementing a few UI changes to make the app smoother.
+
+* 11/23: Further Improved Side Menu functionality by allowing all pages to link to it and removed some bugs.  
+
 ## November 14-21
 * 11/19: Further worked on implementing the GPS positioning into the dart file and polished the achievements page I had in the past.
 
