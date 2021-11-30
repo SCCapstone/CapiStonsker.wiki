@@ -1,6 +1,7 @@
 # Week of (starting on):
 ## November 29, 2021
 * I improved the navigation bar for all pages and the side menu, including improving routing, fixing bugs, and correcting navigation
+* I added a back arrow to all pages
 * I worked with Matt to remove an extra menu button with no function from the top bar
 * I worked with Matt and Ian to add current location tracking, thanks to a point in the right direction from Joe
 ## November 22, 2021
