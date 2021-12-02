@@ -4,6 +4,9 @@
 * I added a back arrow to all pages
 * I worked with Matt to remove an extra menu button with no function from the top bar
 * I worked with Matt and Ian to add current location tracking, thanks to a point in the right direction from Joe
+* I created a tutorial for our app that opens on startup
+* I added FAQs and a button to email app admins to the help page. The button is not functional yet.
+* I added a dynamic button to the side menu that says "log in" and links to the login page if the user is not logged in and says "log out" and links to the logout page if a user is logged in. This will make it easier and faster for a user to log in or out; I removed the corresponding icon from the account page.
 ## November 22, 2021
 * I added a login page to the app
 * I researched user authentication and geolocator libraries
