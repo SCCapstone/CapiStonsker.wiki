@@ -8,6 +8,7 @@
 * I added FAQs and a button to email app admins to the help page. The button is not functional yet.
 * I added a dynamic button to the side menu that says "log in" and links to the login page if the user is not logged in and says "log out" and links to the logout page if a user is logged in. This will make it easier and faster for a user to log in or out; I removed the corresponding icon from the account page.
 * I made it so the account page is only accessible if a user is logged in, otherwise a dialog pops up telling them they must be logged in to access the page
+* I added the capability to search for markers by name (partial or full matches, not case sensitive) from Firebase; markers are displayed in order of their distance from the user.
 ## November 22, 2021
 * I added a login page to the app
 * I researched user authentication and geolocator libraries
