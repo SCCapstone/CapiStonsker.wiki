@@ -1,6 +1,6 @@
 # Week of:
 ## November 29, 2021
-I implemented functionality for checking the GPS location of the user. This was used to display a marker at the user's location and to sort the marker list from the shortest to farthest distance from the user.
+I implemented functionality for checking the GPS location of the user. This was used to display a marker at the user's location and to sort the marker list from the shortest to farthest distance from the user. I also added the functionality for storing information on Firebase per user, under user id. This includes the wishlist, and will eventually include the visited markers and friends list.
 ## November 22, 2021
 I implemented the database list import, as well as creation of map markers for each of the Marker database entries. I also created the small pop-up box when clicking on the map marker and the full information page linked to from there and the marker list page. Additionally, I added the ability to 'favorite' a Marker, adding it to a wishlist which is also displayed on the Wishlist page.
 ## November 15, 2021
