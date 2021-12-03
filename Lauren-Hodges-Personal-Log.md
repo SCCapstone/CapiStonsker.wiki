@@ -1,11 +1,20 @@
 # Week of:
 ***
-## November 13, 2021
+## November 28, 2021
+- Created firebase authorization methods to use in sign-up and log-in
+- fixed related bugs
+- met with Ian and Matt to update on firebase capabilities
+- met with the whole team to record POC demo video
+***
+## November 21, 2021
+- Started research on firebase implementation and authorization for log in usage
+***
+## November 14, 2021
 - Unable to meet with team this week because I had the flu
 - Gained access to firebase from Ian
 - Started implementing research to work on account creation with firebase integration
 ***
-## November 6, 2021
+## November 7, 2021
 - Continued work on POC
 ***
 ## October 31, 2021
