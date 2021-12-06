@@ -1,3 +1,6 @@
+November 28 - December 5
+* Helped debug some of the final parts of the app, did peer reviews and completed my slide on the presentation. 
+
 ## November 21-28
 * 11/27: Worked on how the side menu and navigator interfaced and popped pages. Added a new icon to bottom bar to represent the map. Clicked and tested the apps flow to consider what changes to make. Planning on implementing a few UI changes to make the app smoother.
 
