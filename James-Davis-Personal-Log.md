@@ -1,4 +1,7 @@
 # Week of (starting on):
+***
+## Fall Semester (CSCE 490) below this line
+***
 ## November 29, 2021
 * I improved the navigation bar for all pages and the side menu, including improving routing, fixing bugs, and correcting navigation
 * I added a back arrow to all pages
