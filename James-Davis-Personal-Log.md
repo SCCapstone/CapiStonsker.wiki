@@ -1,6 +1,12 @@
 # Week of (starting on):
 ***
-## CSCE 490
+## CSCE 492 Personal Log (Spring 2022) begins here
+***
+### January 10, 2022
+* 
+***
+## CSCE 490 Personal Log (Fall 2021) begins here
+***
 ### November 29, 2021
 * I improved the navigation bar for all pages and the side menu, including improving routing, fixing bugs, and correcting navigation
 * I added a back arrow to all pages
