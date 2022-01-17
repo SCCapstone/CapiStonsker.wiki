@@ -1,5 +1,8 @@
 # Week of:
 
+## December 16, 2021
+Nothing
+
 ## December 4, 2021
 Created video about the technology and data storage behind our app for the POC. Implemented basic navigation into the project. Some of the UI from the plugin is iffy so still have to fine-tune some of the code. Sent in peer reviews for everyone including myself. 
 
