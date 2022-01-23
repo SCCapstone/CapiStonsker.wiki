@@ -1,4 +1,6 @@
 # Week of:
+## January 10, 2021
+I met with my team to reconvene after winter break and discuss plans moving forward. I also began brainstorming possible tests for the testing milestone.
 ## November 29, 2021
 I implemented functionality for checking the GPS location of the user. This was used to display a marker at the user's location and to sort the marker list from the shortest to farthest distance from the user. I also added the functionality for storing information on Firebase per user, under user id. This includes the wishlist, and will eventually include the visited markers and friends list.
 ## November 22, 2021
