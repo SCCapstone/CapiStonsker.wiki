@@ -1,7 +1,11 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (Spring 2022) begins here
-### January 10, 2022
+### January 24, 2022
 * 
+### January 17, 2022
+* Nothing
+### January 10, 2022
+* I met with Matt, Joe, and Lauren to plan out the spring semester and determine how to approach the testing milestone
 ***
 ## CSCE 490 Personal Log (Fall 2021) begins here
 ### November 29, 2021
