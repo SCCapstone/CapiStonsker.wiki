@@ -1,4 +1,12 @@
-November 28 - December 5
+## January 24-31
+
+## January 17-24
+* Nothing accomplished.
+
+## January 10-17
+* I met with Matt, James and Lauren to discuss how the testing milestone would be completed. We talked about what kind of tests we might try to run and see how our app might be changed for the Beta Release in the future.
+
+## November 28 - December 5
 * Helped debug some of the final parts of the app, did peer reviews and completed my slide on the presentation. 
 
 ## November 21-28
