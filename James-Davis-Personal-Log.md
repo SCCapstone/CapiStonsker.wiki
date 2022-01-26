@@ -1,5 +1,5 @@
 # Week of (starting on):
-## CSCE 492 Personal Log (Spring 2022) begins here
+## CSCE 492 Personal Log (See CSCE 490 log below)
 ### January 24, 2022
 * I created a unit test to ensure values are being properly passed and displayed for the full_info page
 ### January 17, 2022
