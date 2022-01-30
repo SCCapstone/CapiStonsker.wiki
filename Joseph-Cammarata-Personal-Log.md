@@ -1,4 +1,7 @@
 ## January 24-31
+* 01/30: Worked on the behavioral testing with Matt and Ian. Had to figure out how to use the integration testing driver in order to run code that could be executed in terminal within the test. Ian ended up finding out how to run the holistic test.
+
+* 01/28: Began working on behavioral test and reworking the My Markers Page.
 
 ## January 17-24
 * Nothing accomplished.
