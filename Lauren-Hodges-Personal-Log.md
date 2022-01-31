@@ -1,5 +1,17 @@
 # Week of:
 ***
+January 30, 2022
+- 
+***
+## January 23, 2022
+- Nothing (Had limited Internet due to location of isolation for COVID)
+***
+## January 16, 2022
+- Nothing
+***
+## January 9, 2022
+- Met with Joe, Matt, and James to discuss plans for our app for this semester
+***
 ## November 28, 2021
 - Created firebase authorization methods to use in sign-up and log-in
 - fixed related bugs
