@@ -1,4 +1,8 @@
 # Week of:
+## January 24, 2021
+I programmed a unit test for the GPS coordinate distance calculation as well as helped to debug our simple integration test for opening the side menu. 
+## January 17, 2021
+I continued to brainstorm possible tests and begin coding them. 
 ## January 10, 2021
 I met with my team to reconvene after winter break and discuss plans moving forward. I also began brainstorming possible tests for the testing milestone.
 ## November 29, 2021
