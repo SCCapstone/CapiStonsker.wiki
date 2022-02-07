@@ -1,7 +1,9 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (See CSCE 490 log below)
-### January 31, 2022
+### February 7, 2021
 * 
+### January 31, 2022
+* Nothing
 ### January 24, 2022
 * I created a unit test to ensure values are being properly passed and displayed for the full_info page
 * I worked on the ReadMe for the Testing milestone
