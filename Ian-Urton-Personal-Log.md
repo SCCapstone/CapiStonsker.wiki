@@ -1,4 +1,6 @@
 # Week of:
+## January 31, 2021
+I spent this week brainstorming the nearby distance calculations that will be used for marking a marker as "visited", as well as trying to optimize the design for efficiency.
 ## January 24, 2021
 I programmed a unit test for the GPS coordinate distance calculation as well as helped to debug our simple integration test for opening the side menu. 
 ## January 17, 2021
