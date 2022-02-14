@@ -1,7 +1,9 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (See CSCE 490 log below)
-### February 7, 2021
-* 
+### February 14, 2022
+* I changed the bottom nav bar appearance to fit our original UI design
+### February 7, 2022
+* Nothing
 ### January 31, 2022
 * Nothing
 ### January 24, 2022
