@@ -1,7 +1,7 @@
 # Week of:
 
 ## February 13, 2022
-Nothing
+Taking a different perspective on navigation mapping. 
 
 ## February 6, 2022
 Continuation of navigation page and setting up the environment on a new computer. 
