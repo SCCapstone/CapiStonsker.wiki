@@ -1,7 +1,10 @@
 # Week of:
 
+## February 13, 2022
+Nothing
+
 ## February 6, 2022
-Continuation of navigation page and setting up environment on new computer. 
+Continuation of navigation page and setting up the environment on a new computer. 
 
 ## January 30, 2022
 Researching navigation and debugging current navigation code. 
