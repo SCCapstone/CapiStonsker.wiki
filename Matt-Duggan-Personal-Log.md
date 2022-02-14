@@ -1,9 +1,12 @@
 # Week of:
 
-## January 23, 2021
+## January 30, 2022
+Researching navigation and debugging current navigation code. 
+
+## January 23, 2022
 Integration test for drawer opening. Researched unit tests and integration tests. Constructed driver to allow location permissions prior to integration test. 
 
-## January 16, 2021
+## January 16, 2022
 Nothing
 
 ## December 4, 2021
