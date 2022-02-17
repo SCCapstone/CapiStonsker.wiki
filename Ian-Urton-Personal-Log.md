@@ -1,4 +1,8 @@
 # Week of:
+## February 14, 2021
+I restructured our Firebase data storage to use unique IDs for each marker and to store only those IDs for the visited list and wishlist, as well as updated all relevant methods to use IDs.
+## February 7, 2021
+I worked on implementing the nearby distance functionality.
 ## January 31, 2021
 I spent this week brainstorming the nearby distance calculations that will be used for marking a marker as "visited", as well as trying to optimize the design for efficiency.
 ## January 24, 2021
