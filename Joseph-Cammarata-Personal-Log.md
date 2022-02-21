@@ -1,3 +1,18 @@
+## February 21-28
+
+## February 14-21
+* 02/18: Pushed full changes and began working on having it so the markers can redirect when tapped
+
+* 02/17: Adjusted the My Markers Page so that it fully works with the visited list from the user. This should allow each user to see all their visited markers easily from the my markers page
+
+* 02/16: Changed the My Markers Page to support a new object called a CountyCollection. This will hold the visited markers per county for each user.
+
+## February 07-14
+* 02/09: Worked on redesigning the my markers page
+
+## February 01-07
+* Nothin accomplished.
+
 ## January 24-31
 * 01/30: Worked on the behavioral testing with Matt and Ian. Had to figure out how to use the integration testing driver in order to run code that could be executed in terminal within the test. Ian ended up finding out how to run the holistic test.
 
