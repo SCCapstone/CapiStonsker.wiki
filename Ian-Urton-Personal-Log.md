@@ -1,15 +1,17 @@
 # Week of:
-## February 14, 2021
-I restructured our Firebase data storage to use unique IDs for each marker and to store only those IDs for the visited list and wishlist, as well as updated all relevant methods to use IDs.
-## February 7, 2021
+## February 21, 2022
+I implemented filtering for visited, wishlist, or by county for the map and marker list pages.
+## February 14, 2022
+I restructured our Firebase data storage to use unique IDs for each marker and to store only those IDs for the visited list and wishlist, as well as updated all relevant methods to use IDs. I also added a display for the marker information page to show if that marker was visited.
+## February 7, 2022
 I worked on implementing the nearby distance functionality.
-## January 31, 2021
+## January 31, 2022
 I spent this week brainstorming the nearby distance calculations that will be used for marking a marker as "visited", as well as trying to optimize the design for efficiency.
-## January 24, 2021
+## January 24, 2022
 I programmed a unit test for the GPS coordinate distance calculation as well as helped to debug our simple integration test for opening the side menu. 
-## January 17, 2021
+## January 17, 2022
 I continued to brainstorm possible tests and begin coding them. 
-## January 10, 2021
+## January 10, 2022
 I met with my team to reconvene after winter break and discuss plans moving forward. I also began brainstorming possible tests for the testing milestone.
 ## November 29, 2021
 I implemented functionality for checking the GPS location of the user. This was used to display a marker at the user's location and to sort the marker list from the shortest to farthest distance from the user. I also added the functionality for storing information on Firebase per user, under user id. This includes the wishlist, and will eventually include the visited markers and friends list.
