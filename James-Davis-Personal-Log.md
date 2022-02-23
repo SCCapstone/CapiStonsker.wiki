@@ -1,5 +1,10 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (See CSCE 490 log below)
+### February 21, 2022
+* I added a search bar to the home and marker list pages
+* I improved the search bar to update automatically when a new character is entered
+* I made the search bar filter search results by distance on the marker list page
+* I made the search bar functional with wishlist or recently visited filters on
 ### February 14, 2022
 * I changed the bottom nav bar appearance to fit our original UI design
 ### February 7, 2022
