@@ -5,6 +5,7 @@
 * I improved the search bar to update automatically when a new character is entered
 * I made the search bar filter search results by distance on the marker list page
 * I made the search bar functional with wishlist or recently visited filters on
+* I worked with Matt to fix some UI issues on the main page and create a button to move to user's current location
 ### February 14, 2022
 * I changed the bottom nav bar appearance to fit our original UI design
 ### February 7, 2022
