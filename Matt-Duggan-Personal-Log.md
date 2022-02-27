@@ -1,5 +1,11 @@
 # Week of:
 
+## Febraury 27, 2022
+Successful rendering of navigation page. Additionally, cleaned up dart update bug and flutter_mapbox bug (Still unable to fix intial zoom). Finding a proper way to go further than one marker (Possibly change to tapping on a marker layer, rather than the carousel approach). 
+
+## February 20, 2022
+Implementing navigation with mapbog_gl
+
 ## February 13, 2022
 Taking a different perspective on navigation mapping. 
 
