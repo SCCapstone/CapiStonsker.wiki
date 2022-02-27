@@ -1,7 +1,19 @@
 # Week of:
 ***
-January 30, 2022
-- 
+## February 21, 2022
+- Medical issues caused limited work on my end this week (discussed with team, Beta Release expectations were edited)
+- Fixed email/password log-in glitches, decided to push Google sign in bug fixes to RC1
+- Created an edit account page that allows users to add a profile name and bio to their account
+- Updated side menu and account page with updated user info from edit account page
+***
+## February 13, 2022
+- Computer crash: redownloaded all coding IDEs, the repo, had to spend most of the week troubleshooting because the project wouldn't build on my computer
+***
+## February 6, 2022
+- Started researching firebase user account information storage, and call functions to update display name and potentially a bio/profile picture
+***
+## January 30, 2022
+- Went through POC account code to double check functionality and check for bugs/issues
 ***
 ## January 23, 2022
 - Nothing (Had limited Internet due to location of isolation for COVID)
