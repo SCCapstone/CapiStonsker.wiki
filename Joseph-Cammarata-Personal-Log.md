@@ -1,9 +1,9 @@
 ## February 21-28
-*02/27: finalized camera authentication. Helped clear up a few bugs and aesthetic changes before the apk realease. 
+* 02/27: Finalized camera authentication. Helped clear up a few bugs and aesthetic changes before the apk realease. 
 
-*02/25: Created a take picture screen so the camera can actually be displayed. Added buttons that save the image on the camera and return the path to the image. Need to decide if we will store the images on the user side or locally with a phone. In implementing this also realized that there should be an option for users to use an image from a saved photos. 
+* 02/25: Created a take picture screen so the camera can actually be displayed. Added buttons that save the image on the camera and return the path to the image. Need to decide if we will store the images on the user side or locally with a phone. In implementing this also realized that there should be an option for users to use an image from a saved photos. 
 
-*02/24: Created a Camera Controller class in which the camera is initialized from the device. Assigned this list of cameras to a global variable so that it could be used across multiple pages.
+* 02/24: Created a Camera Controller class in which the camera is initialized from the device. Assigned this list of cameras to a global variable so that it could be used across multiple pages.
 
 * 02/22: Began working on implementing the camera for the authentication page. Found a way to link the account button to a new page with the image.
 
