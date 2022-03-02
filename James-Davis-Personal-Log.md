@@ -1,5 +1,5 @@
 # Week of (starting on):
-## CSCE 492 Personal Log (Spring 2022) begins here (See CSCE 490 log below)
+## CSCE 492 Personal Log (Spring 2022) begins here
 ### April 18, 2022
 * 
 ### April 11, 2022
