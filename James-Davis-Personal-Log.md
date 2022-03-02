@@ -1,5 +1,21 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (See CSCE 490 log below)
+### April 18, 2022
+* 
+### April 11, 2022
+* 
+### April 4, 2022
+* 
+### March 28, 2022
+* 
+### March 21, 2022
+* 
+### March 14, 2022
+* 
+### March 7, 2022
+* 
+### February 28, 2022
+* 
 ### February 21, 2022
 * I added a search bar to the home and marker list pages
 * I improved the search bar to update automatically when a new character is entered
