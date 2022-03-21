@@ -1,5 +1,8 @@
 # Week of:
 
+## March 13, 2022
+Copied over main map page code to nav page. Addressing basic appearance issues with nav page
+
 ## March 6, 2022
 Nothing - Spring Break
 
