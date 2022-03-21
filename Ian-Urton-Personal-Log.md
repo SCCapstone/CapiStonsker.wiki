@@ -1,4 +1,10 @@
 # Week of:
+## March 13, 2022
+Researched some of the packages that we have been using in relation to open issues.
+## March 6, 2022
+Spring Break
+## February 27, 2022
+Assisting other team members with testing/debugging their assigned features.
 ## February 21, 2022
 I implemented filtering for visited, wishlist, or by county for the map and marker list pages.
 ## February 14, 2022
