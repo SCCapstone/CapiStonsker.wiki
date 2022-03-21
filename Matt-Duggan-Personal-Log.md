@@ -1,5 +1,8 @@
 # Week of:
 
+## March 6, 2022
+Nothing - Spring Break
+
 ## Febraury 27, 2022
 Successful rendering of navigation page. Additionally, cleaned up dart update bug and flutter_mapbox bug (Still unable to fix intial zoom). Finding a proper way to go further than one marker (Possibly change to tapping on a marker layer, rather than the carousel approach). 
 
