@@ -1,5 +1,8 @@
 # Week of:
 
+## March 20, 2022
+on action when click on nav it will go from users location to the designated marker. Click again to remove or change markers. Then, add another marker by clicking and holding for 1.5 seconds. (Try to get implemented by Tuesday) This should address all nav issues and splash screen issues. 
+
 ## March 13, 2022
 Copied over main map page code to nav page. Addressing basic appearance issues with nav page
 
