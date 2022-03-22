@@ -1,3 +1,6 @@
+## March 01-22
+* Did not work on app
+
 ## February 21-28
 * 02/27: Finalized camera authentication. Helped clear up a few bugs and aesthetic changes before the apk realease. 
 
