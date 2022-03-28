@@ -7,15 +7,17 @@
 ### April 4, 2022
 * 
 ### March 28, 2022
-* 
+* I created a launcher icon for our app
+* I created a business email to receive questions or reported issues from the app
+* I worked with Matt to fix the issue with the tutorial showing up every time a user returns to the home page
 ### March 21, 2022
-* 
+* Nothing
 ### March 14, 2022
-* 
+* Nothing
 ### March 7, 2022
-* 
+* Nothing
 ### February 28, 2022
-* 
+* Nothing
 ### February 21, 2022
 * I added a search bar to the home and marker list pages
 * I improved the search bar to update automatically when a new character is entered
