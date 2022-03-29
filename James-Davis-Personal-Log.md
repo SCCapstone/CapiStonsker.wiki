@@ -10,6 +10,8 @@
 * I created a launcher icon for our app
 * I created a business email to receive questions or reported issues from the app
 * I worked with Matt to fix the issue with the tutorial showing up every time a user returns to the home page
+* I fixed a bug with the clear button on the search bar
+* I worked with Matt on fixing a bug with centering the map on user location
 ### March 21, 2022
 * Nothing
 ### March 14, 2022
