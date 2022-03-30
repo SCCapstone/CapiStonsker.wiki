@@ -12,6 +12,7 @@
 * I worked with Matt to fix the issue with the tutorial showing up every time a user returns to the home page
 * I fixed a bug with the clear button on the search bar
 * I worked with Matt on fixing a bug with centering the map on user location
+* I updated the readme with instructions for running the .apk without needing to download source code
 ### March 21, 2022
 * Nothing
 ### March 14, 2022
