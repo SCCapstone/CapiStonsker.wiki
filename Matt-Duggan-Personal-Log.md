@@ -1,4 +1,6 @@
 # Week of:
+## April 3, 2022
+Added distance and duration metrics in top right of plan route page. Planning on adding tests where necessary. 
 
 ## March 27, 2022
 Worked on fixing automatic return to user location and filter issues (counties). Additionally, resolved geometry object from matbox! plan route is now possible. 
