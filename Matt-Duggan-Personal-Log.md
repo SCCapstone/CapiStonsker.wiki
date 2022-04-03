@@ -3,7 +3,7 @@
 Added distance and duration metrics in top right of plan route page. Planning on adding tests where necessary. 
 
 ## March 27, 2022
-Worked on fixing automatic return to user location and filter issues (counties). Additionally, resolved geometry object from matbox! plan route is now possible. 
+Worked on fixing automatic return to user location and filter issues (counties). Additionally, resolved geometry object from matbox! plan route is now possible. Resolved issue for why tutorial was showing every time with James. 
 
 ## March 20, 2022
 on action when click on nav it will go from users location to the designated marker. Click again to remove or change markers. Then, add another marker by clicking and holding for 1.5 seconds. (Try to get implemented by Tuesday) This should address all nav issues and splash screen issues. 
