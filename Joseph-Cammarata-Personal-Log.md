@@ -1,9 +1,20 @@
-## March 01-22
+## March 27 - April 03
+* 04/03: Debugged more by fixing the side bar crash when the user was not logged in but did have a user account.
+
+* 04/02: Debugged new user errors that came from null objects. Added a prettier side menu and implemented text wrapping along the name and image bases. Added a default photo URL so that in the future when users register, there is a new picture instead of a white screen. Worked on further fixing the image to update correctly without needing to restart. 
+
+* 03/30-04/01: Implemented firebase storage within the app to store and update the user photos. The account photo page no longer had the crash and needed to store the image to firebase as well as the URL to a new field within each user. 
+
+* 03/28: Added functionality to the button for the library so that the user could access the phones contents. Changed the appearances of the icons and allowed user to go back and tap out of the bottom bar.
+
+* 03/27: Began working on adding functionality so that the user could access pictures from the library. To do this I implemented a button pop up bar and created two buttons. 
+
+## March 01-26
 * Did not work on app
 
 ## February 21-28
 * 02/27: Finalized camera authentication. Helped clear up a few bugs and aesthetic changes before the apk realease. 
-
+/
 * 02/25: Created a take picture screen so the camera can actually be displayed. Added buttons that save the image on the camera and return the path to the image. Need to decide if we will store the images on the user side or locally with a phone. In implementing this also realized that there should be an option for users to use an image from a saved photos. 
 
 * 02/24: Created a Camera Controller class in which the camera is initialized from the device. Assigned this list of cameras to a global variable so that it could be used across multiple pages.
