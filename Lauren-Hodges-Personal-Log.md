@@ -1,6 +1,24 @@
 # Week of:
 ***
-## February 21, 2022
+## March 27, 2022
+- Updated account page navigation
+- Created bio implementation for account
+- Updated visited and badge according to visited in Account and Side Menu
+- Fixed basic navigation through app
+***
+## March 20, 2022
+- Updated all plugin versions, IDE's, etc. in preparation for working on RC1
+***
+## March 13, 2022
+- Nothing
+***
+## March 6, 2022
+- Spring break, nothing
+***
+## February 27, 2022
+- Nothing
+***
+## February 20, 2022
 - Medical issues caused limited work on my end this week (discussed with team, Beta Release expectations were edited)
 - Fixed email/password log-in glitches, decided to push Google sign in bug fixes to RC1
 - Created an edit account page that allows users to add a profile name and bio to their account
