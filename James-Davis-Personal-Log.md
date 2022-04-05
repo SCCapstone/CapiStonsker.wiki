@@ -5,7 +5,9 @@
 ### April 11, 2022
 * 
 ### April 4, 2022
-* 
+* I created 20 issues for the [capstone22 team](https://github.com/SCCapstone/capstone22) for the [Quality Assurance milestone](https://capstone.cse.sc.edu/milestone/quality-assurance/). Matt and I worked together on testing and together did all needed testing for the milestone (he created 13 issues)
+* I added HTML and CSS code to a new folder in our repo to create a framework for our demo website
+* I worked with our team to delegate the work for the rest of the semester. Matt is going to work on behavioral tests, Ian will add unit tests, and I will work with Joe and Lauren on creating the demo website. We will address bugs from the QA team and teacher feedback as appropriate based on who originally coded what, and we will work together on the final demo video.
 ### March 28, 2022
 * I created a launcher icon for our app
 * I created a business email to receive questions or reported issues from the app
