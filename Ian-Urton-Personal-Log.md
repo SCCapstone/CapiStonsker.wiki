@@ -1,4 +1,10 @@
 # Week of:
+## April 3, 2022
+Started work on unit testing and resolves bugs from the RC1 milestone.
+## March 27, 2022
+Worked to complete RC1 issues and assist teammates in testing their implementations.
+## March 20, 2022
+No work was completed due to travel.
 ## March 13, 2022
 Researched some of the packages that we have been using in relation to open issues.
 ## March 6, 2022
