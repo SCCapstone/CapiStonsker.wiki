@@ -1,4 +1,11 @@
 # Week of:
+
+## April 17, 2022
+Continuing the plan route fixes and more behavioral tests. 
+
+## April 10, 2022
+Updated read me with table of contents. Added behavioral test and plan route fixes. 
+
 ## April 3, 2022
 Added distance and duration metrics in top right of plan route page. Planning on adding tests where necessary. 
 
