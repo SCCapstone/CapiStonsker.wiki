@@ -1,3 +1,15 @@
+## April 10 - April 17
+* 04/17: Worked on the account profile bug and added new content to the website, introducing a formatted area for content and an image gallery.
+
+* 04/15: Began implementing possible image areas for the app website as well as some formatting parts.
+
+* 04/14: Sat down with James and Lauren to plan out website design.
+
+## April 03 - April 10
+* 04/10: Looked at Capstone 22 and their issues that we gave them. 
+
+* 04/06: Looked into profile picture issue. Got it so that when pulling an image from a library it worked but from a direct picture it still had a bug updating the profile picture. 
+
 ## March 27 - April 03
 * 04/03: Debugged more by fixing the side bar crash when the user was not logged in but did have a user account.
 
