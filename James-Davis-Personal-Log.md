@@ -1,9 +1,12 @@
 # Week of (starting on):
 ## CSCE 492 Personal Log (Spring 2022) begins here
 ### April 18, 2022
-* 
+* I wrote the paper for the honors thesis requirement
+* I wrapped up the content for our demo website
 ### April 11, 2022
-* 
+* I added content to our demo website
+* I labeled incoming QA issues and updated our readme
+* I coordinated with my teammates to ensure all of the remaining work for the semester is assigned
 ### April 4, 2022
 * I created 20 issues for the [capstone22 team](https://github.com/SCCapstone/capstone22) for the [Quality Assurance milestone](https://capstone.cse.sc.edu/milestone/quality-assurance/). Matt and I worked together on testing and together did all needed testing for the milestone (he created 13 issues)
 * I added HTML and CSS code to a new folder in our repo to create a framework for our demo website
