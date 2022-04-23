@@ -1,4 +1,8 @@
 # Week of:
+## April 17, 2022
+Reworked new unit tests. Also met with the group to record our final demo video, which I began editing. I also completed peer reviews this week.
+## April 10, 2022
+Resolved bugs from the group doing QA for our project, mostly relating to the friends system.
 ## April 3, 2022
 Started work on unit testing and resolves bugs from the RC1 milestone.
 ## March 27, 2022
