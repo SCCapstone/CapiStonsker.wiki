@@ -1,4 +1,6 @@
 # Week of:
+## April 24, 2022
+Uploaded and submitted the final demo video. Completed the senior survey and peer reviews.
 ## April 17, 2022
 Reworked new unit tests. Also met with the group to record our final demo video, which I began editing. I also completed peer reviews this week.
 ## April 10, 2022
