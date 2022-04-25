@@ -1,7 +1,7 @@
 # Week of:
 
 ## April 24, 2022
-Making behavioral tests for the application. Not making huge strides in getting past continual user location, but have unified it into a driver. Made technology portion of the demo video. 
+Making behavioral tests for the application. Not making huge strides in getting past continual user location, but have unified it into a driver. Made technology portion of the demo video. Completed peer reviews. 
 
 ## April 17, 2022
 Continuing the plan route fixes and more on the idea of behavioral tests. It's giving me massive problems with our continual user_location updates. 
