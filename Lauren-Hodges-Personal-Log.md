@@ -1,5 +1,16 @@
 # Week of:
 ***
+## April 17, 2022
+- Met with team to record final demo video
+- Finished website development
+***
+## April 10, 2022
+- Continued website development
+***
+## April 3, 2022
+- Fixed bug with display name
+- Began working on website
+***
 ## March 27, 2022
 - Updated account page navigation
 - Created bio implementation for account
